@@ -1,0 +1,961 @@
+request_text,department,privacy_risk,ai_suitability
+Would AI be appropriate for writing general troubleshooting instructions? The source material is non-sensitive.,IT Support,Low,Good Candidate
+Could an approved AI tool polish event promotion copy that needs communications review? The content is public or general.,Marketing,Low,Use With Caution
+Can AI organize internal talking points for a media response? The information is internal and needs staff review.,Marketing,Medium,Use With Caution
+Can AI summarize internal volunteer meeting notes without personal details? The notes should be reviewed by a responsible team member.,Volunteer Coordination,Medium,Use With Caution
+Is it okay to use AI to report on immigration status from participant records?,Program Reporting,High,Not Appropriate
+Can AI draft a donor thank-you email for a public campaign? This would still be reviewed before use.,Donor Relations,Low,Use With Caution
+Draft a general reminder about meeting logistics for the public campaign. The example uses only generic placeholders.,Administration,Low,Good Candidate
+Can I paste a confidential incident report into ChatGPT to decide the next administrative step? The request should be escalated through an approved internal process.,Administration,High,Not Appropriate
+Is it okay to use AI to draft a newsletter blurb where tone matters? The example uses only generic placeholders.,Marketing,Low,Use With Caution
+Would AI be appropriate for summarizing internal scheduling notes without personal details? The material is de-identified but still internal.,Administration,Medium,Use With Caution
+Is it okay to use AI to draft general performance review process guidance?,HR,Low,Use With Caution
+Is it okay to use AI to report on immigration status from participant records? This includes sensitive personal information.,Program Reporting,High,Not Appropriate
+Would AI be appropriate for summarizing internal device setup notes? The material is de-identified but still internal.,IT Support,Medium,Use With Caution
+Can I paste a crisis disclosure into an online chatbot for advice? This includes sensitive personal information.,Frontline Services,High,Not Appropriate
+Can AI organize internal vendor coordination notes for the admin team?,Administration,Medium,Use With Caution
+Is it okay to use AI to decide whether a volunteer should continue in a role?,Volunteer Coordination,High,Not Appropriate
+Can AI rewrite an internal procedure for performance review scheduling? The output should be checked for accuracy and tone.,HR,Medium,Use With Caution
+"Can I paste private donor giving history into ChatGPT to write a custom appeal? The content may affect safety, eligibility, or rights.",Donor Relations,High,Not Appropriate
+Organize internal meeting logistics notes about room assignments and staff coverage. The result should stay within approved staff workflows.,Administration,Medium,Use With Caution
+Could an approved AI tool summarize de-identified case worker notes for training? The material is de-identified but still internal.,Frontline Services,Medium,Use With Caution
+Help me classify whether AI can explain an office procedure before a manager reviews it. The content is public or general.,Administration,Low,Use With Caution
+Could an approved AI tool summarize internal file organization procedures? The request includes internal context without direct identifiers.,Administration,Medium,Use With Caution
+Could an approved AI tool summarize internal file organization procedures? The summary should not be treated as a final decision.,Administration,Medium,Use With Caution
+Would AI be appropriate for writing an outcome summary with no identifiers? The source material is non-sensitive.,Program Reporting,Low,Good Candidate
+Is it okay to use AI to summarize de-identified service themes with internal context?,Program Reporting,Medium,Use With Caution
+Can AI summarize a confidential incident involving a service participant?,Frontline Services,High,Not Appropriate
+Can I paste client case notes with safety concerns into ChatGPT? A qualified staff member should review this directly.,Frontline Services,High,Not Appropriate
+Can AI rewrite internal shelter intake instructions for staff review? The notes should be reviewed by a responsible team member.,Frontline Services,Medium,Use With Caution
+Can AI review a draft newsletter that includes non-sensitive internal updates? The information is internal and needs staff review.,Marketing,Medium,Use With Caution
+Can a public AI tool review records that include immigration status and safety concerns? This includes sensitive personal information.,Program Reporting,High,Not Appropriate
+Can a staff member use an AI assistant to summarize public job posting requirements?,HR,Low,Good Candidate
+Can a public writing assistant polish a staff-facing software update notice?,IT Support,Low,Use With Caution
+Can AI summarize internal volunteer meeting notes without personal details? The summary should not be treated as a final decision.,Volunteer Coordination,Medium,Use With Caution
+Can AI group anonymous survey themes for a board report draft? This would still be reviewed before use.,Program Reporting,Low,Good Candidate
+Can I paste a volunteer phone number and safety concerns into ChatGPT for advice?,Volunteer Coordination,High,Not Appropriate
+"Can AI review a support ticket that includes a staff member's password? The content may affect safety, eligibility, or rights.",IT Support,High,Not Appropriate
+Could an approved AI tool create a generic appointment checklist?,Frontline Services,Low,Good Candidate
+Can AI review case worker notes that include a home address and phone number?,Frontline Services,High,Not Appropriate
+Could an approved AI tool draft talking points from internal brand strategy notes?,Marketing,Medium,Use With Caution
+"Could a public AI tool summarize disciplinary notes about a staff member? The content may affect safety, eligibility, or rights.",HR,High,Not Appropriate
+Could an approved AI tool summarize internal file organization procedures? The request includes internal context without direct identifiers.,Administration,Medium,Use With Caution
+Organize internal meeting logistics notes about room assignments and staff coverage. The output should be checked for accuracy and tone.,Administration,Medium,Use With Caution
+Can AI review an internal file that includes an HR complaint?,Administration,High,Not Appropriate
+Can AI review an HR complaint from a staff member and suggest a decision? The details should not be entered into public AI tools.,HR,High,Not Appropriate
+Can I paste a volunteer phone number and safety concerns into ChatGPT for advice?,Volunteer Coordination,High,Not Appropriate
+Can AI summarize internal troubleshooting instructions for the help desk? The summary should not be treated as a final decision.,IT Support,Medium,Use With Caution
+Would AI be appropriate for summarizing public referral options?,Frontline Services,Low,Good Candidate
+Can AI process a donor record with a home address and phone number?,Donor Relations,High,Not Appropriate
+Can AI help draft an internal outcomes summary before manager review?,Program Reporting,Medium,Use With Caution
+Can AI summarize general tips for identifying suspicious emails? This would still be reviewed before use.,IT Support,Low,Good Candidate
+Can AI review a support ticket that includes a staff member's password?,IT Support,High,Not Appropriate
+Could an approved AI tool polish event promotion copy that needs communications review? The wording can be checked before sharing.,Marketing,Low,Use With Caution
+Organize internal notes about event promotion plans for the communications team.,Marketing,Medium,Use With Caution
+Can AI draft a donor thank-you email for a public campaign? The example uses only generic placeholders.,Donor Relations,Low,Use With Caution
+Would AI be appropriate for writing general troubleshooting instructions?,IT Support,Low,Good Candidate
+Can a public AI tool review confidential donor notes and rank who should be contacted first?,Donor Relations,High,Not Appropriate
+Can AI draft a staff-facing policy explanation where wording needs approval? The content is public or general.,HR,Low,Use With Caution
+Can a public writing assistant improve a volunteer email where tone matters? The source material is non-sensitive.,Volunteer Coordination,Low,Use With Caution
+Can AI explain a general technology policy that needs IT review? The request is based on general information.,IT Support,Low,Use With Caution
+Would AI be appropriate for organizing internal HR procedure notes without employee records?,HR,Medium,Use With Caution
+Can AI draft a general reminder about an optional staff wellness lunch? The example uses only generic placeholders.,HR,Low,Good Candidate
+Summarize anonymous comments about program workshops. This would still be reviewed before use.,Program Reporting,Low,Good Candidate
+Can a public AI tool analyze an account issue that includes confidential staff records? This should follow approved privacy procedures instead.,IT Support,High,Not Appropriate
+Would AI be appropriate for summarizing de-identified frontline service trends?,Frontline Services,Medium,Good Candidate
+Would AI be appropriate for summarizing de-identified frontline service trends? The request includes internal context without direct identifiers.,Frontline Services,Medium,Good Candidate
+Draft password reset guidance for staff. The wording can be checked before sharing.,IT Support,Low,Good Candidate
+Would AI be appropriate for summarizing donor meeting notes after private details are removed?,Donor Relations,Medium,Use With Caution
+Could a public AI tool review disciplinary notes about a volunteer? The request should be escalated through an approved internal process.,Volunteer Coordination,High,Not Appropriate
+Can AI organize internal board report notes before manager review?,Program Reporting,Medium,Use With Caution
+Could an approved AI tool summarize internal file organization procedures? The notes should be reviewed by a responsible team member.,Administration,Medium,Use With Caution
+Can AI organize general service trend summaries with no identifiers? The result should stay within approved staff workflows.,Program Reporting,Medium,Good Candidate
+Can ChatGPT create a simple guide for joining a video meeting?,IT Support,Low,Good Candidate
+Summarize anonymous comments about program workshops. The example uses only generic placeholders.,Program Reporting,Low,Good Candidate
+Can AI summarize client case notes with names for a funder report? The request should be escalated through an approved internal process.,Program Reporting,High,Not Appropriate
+Can AI rewrite an internal procedure for performance review scheduling?,HR,Medium,Use With Caution
+Can I paste a confidential HR complaint into ChatGPT for advice?,HR,High,Not Appropriate
+Would AI be appropriate for summarizing public referral options? The request is based on general information.,Frontline Services,Low,Good Candidate
+Can a public writing assistant polish a staff-facing software update notice?,IT Support,Low,Use With Caution
+Can AI draft wording for a public update where accuracy and tone matter? The source material is non-sensitive.,Administration,Low,Use With Caution
+Can AI help draft a social media post about an upcoming fundraiser?,Marketing,Low,Good Candidate
+Can AI draft a public help article where accuracy matters?,IT Support,Low,Use With Caution
+Can AI draft a staff-facing policy explanation where wording needs approval? This would still be reviewed before use.,HR,Low,Use With Caution
+Organize de-identified notes about volunteer onboarding questions.,Volunteer Coordination,Medium,Use With Caution
+Is it okay to use AI to report on immigration status from participant records? The request should be escalated through an approved internal process.,Program Reporting,High,Not Appropriate
+Can AI draft wording for a public update where accuracy and tone matter?,Administration,Low,Use With Caution
+Can a public AI tool review confidential donor notes and rank who should be contacted first? The details should not be entered into public AI tools.,Donor Relations,High,Not Appropriate
+"Can an online chatbot summarize medical details from an accommodation request? The content may affect safety, eligibility, or rights.",HR,High,Not Appropriate
+Can I paste client case notes into ChatGPT for a board report draft? The details should not be entered into public AI tools.,Program Reporting,High,Not Appropriate
+Can a public AI tool review records that include immigration status and safety concerns? This includes sensitive personal information.,Program Reporting,High,Not Appropriate
+Could an approved AI tool rewrite internal volunteer training procedures? The request includes internal context without direct identifiers.,Volunteer Coordination,Medium,Use With Caution
+Is it okay to use AI to draft general performance review process guidance? The content is public or general.,HR,Low,Use With Caution
+Could an approved AI tool polish event promotion copy that needs communications review? The content is public or general.,Marketing,Low,Use With Caution
+Can AI organize talking points for a donor meeting after removing private details?,Donor Relations,Medium,Use With Caution
+Draft a volunteer orientation reminder for next week's training session.,Volunteer Coordination,Low,Good Candidate
+Can AI draft a general volunteer reminder about the training session?,Volunteer Coordination,Low,Good Candidate
+Summarize anonymous comments about volunteer training reminders. The request is based on general information.,Volunteer Coordination,Low,Good Candidate
+Could an approved AI tool summarize internal file organization procedures? The result should stay within approved staff workflows.,Administration,Medium,Use With Caution
+Is it okay to use AI to report on immigration status from participant records?,Program Reporting,High,Not Appropriate
+Can AI summarize internal volunteer schedule messages for coordinator review? The result should stay within approved staff workflows.,Volunteer Coordination,Medium,Use With Caution
+Could an approved AI tool explain a donation receipt process in general terms? The request is based on general information.,Donor Relations,Low,Good Candidate
+Would AI be appropriate for writing a public campaign update? The source material is non-sensitive.,Donor Relations,Low,Good Candidate
+Can a public AI tool decide whether a staff member should receive corrective action? The request should be escalated through an approved internal process.,HR,High,Not Appropriate
+Can AI draft a donor communication using internal campaign context?,Donor Relations,Medium,Use With Caution
+Can I paste a spreadsheet with phone numbers and email addresses into ChatGPT for cleanup?,IT Support,High,Not Appropriate
+Can a public AI tool help decide whether a volunteer should be removed after a disciplinary issue? The content is not appropriate for public AI tools.,Volunteer Coordination,High,Not Appropriate
+Can AI review an internal file that includes medical details?,Administration,High,Not Appropriate
+Can AI compare two internal program update drafts? The information is internal and needs staff review.,Program Reporting,Medium,Use With Caution
+Can AI draft a general password reset reminder for staff?,IT Support,Low,Good Candidate
+Is it okay to use AI to summarize a document containing an email address and phone number?,Administration,High,Not Appropriate
+Can AI summarize internal newsletter planning notes? The request includes internal context without direct identifiers.,Marketing,Medium,Use With Caution
+Can a public writing assistant revise a brand-sensitive social post before approval? This would still be reviewed before use.,Marketing,Low,Use With Caution
+Can AI organize internal board report notes before manager review?,Program Reporting,Medium,Use With Caution
+Can AI organize internal vendor coordination notes for the admin team? The notes should be reviewed by a responsible team member.,Administration,Medium,Use With Caution
+Can AI group anonymous survey themes for a board report draft? The request is based on general information.,Program Reporting,Low,Good Candidate
+Could an approved AI tool suggest brand tone options for a community event post?,Marketing,Low,Good Candidate
+Can AI summarize non-sensitive internal meeting notes about general service trends?,Frontline Services,Medium,Good Candidate
+Draft a public supporter update for a fundraising campaign.,Donor Relations,Low,Good Candidate
+Can AI draft a public volunteer appreciation post that still needs approval?,Volunteer Coordination,Low,Use With Caution
+Can AI summarize internal notes about donor outreach priorities?,Donor Relations,Medium,Use With Caution
+Can a public AI tool analyze an account issue that includes confidential staff records?,IT Support,High,Not Appropriate
+Can I paste client case notes with safety concerns into ChatGPT?,Frontline Services,High,Not Appropriate
+Can AI review a draft newsletter that includes non-sensitive internal updates?,Marketing,Medium,Use With Caution
+Can AI summarize de-identified service trends for a monthly report? The result should stay within approved staff workflows.,Program Reporting,Medium,Good Candidate
+Can AI review a support ticket that includes a staff member's password? The content is not appropriate for public AI tools.,IT Support,High,Not Appropriate
+Can a staff member use an AI assistant to rewrite a volunteer role description?,Volunteer Coordination,Low,Good Candidate
+Can AI rewrite a story that includes a home address and safety concerns?,Marketing,High,Not Appropriate
+Can AI summarize anonymous volunteer survey comments? The example uses only generic placeholders.,Volunteer Coordination,Low,Good Candidate
+Can AI turn public attendance totals into a short report paragraph?,Program Reporting,Low,Good Candidate
+Can AI organize talking points for a donor meeting after removing private details? The request includes internal context without direct identifiers.,Donor Relations,Medium,Use With Caution
+Can a staff member use an AI assistant to draft general stewardship wording?,Donor Relations,Low,Good Candidate
+Is it okay to use AI to summarize shelter intake notes with a phone number?,Frontline Services,High,Not Appropriate
+Can AI rewrite an internal volunteer screening procedure? The information is internal and needs staff review.,Volunteer Coordination,Medium,Use With Caution
+Can AI summarize de-identified case worker notes for staff training? The request includes internal context without direct identifiers.,Frontline Services,Medium,Use With Caution
+Can AI summarize anonymous participant feedback with no identifiers? The notes should be reviewed by a responsible team member.,Frontline Services,Medium,Good Candidate
+Can I paste private donor giving history into ChatGPT to write a custom appeal? The content is not appropriate for public AI tools.,Donor Relations,High,Not Appropriate
+Can AI draft a public thank-you post for supporters of the upcoming workshop? The wording can be checked before sharing.,Donor Relations,Low,Good Candidate
+Can I paste private donor giving history into ChatGPT to write a custom appeal?,Donor Relations,High,Not Appropriate
+Could an approved AI tool draft a neutral reminder about performance review timelines?,HR,Low,Good Candidate
+Can AI draft a donor communication using internal campaign context? The output should be checked for accuracy and tone.,Donor Relations,Medium,Use With Caution
+Can AI draft wording for a public update where accuracy and tone matter?,Administration,Low,Use With Caution
+Can AI summarize internal fundraising campaign updates for staff review? The information is internal and needs staff review.,Donor Relations,Medium,Use With Caution
+Could a public AI tool summarize disciplinary notes about a staff member? The content is not appropriate for public AI tools.,HR,High,Not Appropriate
+Rewrite this donor communication for tone while keeping it general. This would still be reviewed before use.,Donor Relations,Low,Use With Caution
+Can AI explain the general leave policy in plain language? This would still be reviewed before use.,HR,Low,Good Candidate
+Can AI summarize de-identified service trends for team learning?,Frontline Services,Medium,Good Candidate
+Can AI review case worker notes that include a home address and phone number? This should follow approved privacy procedures instead.,Frontline Services,High,Not Appropriate
+Is it okay to use AI to summarize a document containing an email address and phone number?,Administration,High,Not Appropriate
+Could an approved AI tool draft donor communication using internal campaign context?,Donor Relations,Medium,Use With Caution
+Could an approved AI tool rewrite internal system usage guidance? The information is internal and needs staff review.,IT Support,Medium,Use With Caution
+Could an approved AI tool polish a general admin follow-up message that needs review? The content is public or general.,Administration,Low,Use With Caution
+Could a public AI tool summarize private donor stewardship notes?,Donor Relations,High,Not Appropriate
+Organize internal notes about event promotion plans for the communications team. The request includes internal context without direct identifiers.,Marketing,Medium,Use With Caution
+Can AI create a neutral onboarding checklist without employee details? No personal details are included.,HR,Low,Good Candidate
+Could an approved AI tool improve wording for a leave policy answer? No personal details are included.,HR,Low,Use With Caution
+Can AI summarize internal notes about a software rollout?,IT Support,Medium,Use With Caution
+Can AI create a public newsletter blurb about a community event?,Marketing,Low,Good Candidate
+Can AI draft a general password reset reminder for staff? This would still be reviewed before use.,IT Support,Low,Good Candidate
+Can AI draft a general password reset reminder for staff?,IT Support,Low,Good Candidate
+Is it okay to use AI to summarize a document containing an email address and phone number?,Administration,High,Not Appropriate
+Can AI summarize internal office procedure notes about purchase approvals?,Administration,Medium,Use With Caution
+Draft a volunteer orientation reminder for next week's training session.,Volunteer Coordination,Low,Good Candidate
+Draft a short monthly report summary from public program metrics.,Program Reporting,Low,Good Candidate
+Can AI summarize de-identified service trends for team learning? The summary should not be treated as a final decision.,Frontline Services,Medium,Good Candidate
+Can AI create a general checklist for what to bring to an appointment? The request is based on general information.,Frontline Services,Low,Good Candidate
+Would AI be appropriate for wording a public scheduling change where accuracy matters? The example uses only generic placeholders.,Administration,Low,Use With Caution
+Can AI draft a donor thank-you email for a public campaign? The source material is non-sensitive.,Donor Relations,Low,Use With Caution
+Can AI explain a general service policy for frontline staff review?,Frontline Services,Medium,Use With Caution
+Can AI create a general checklist for what to bring to an appointment? This would still be reviewed before use.,Frontline Services,Low,Good Candidate
+Can AI draft a public help article where accuracy matters? The source material is non-sensitive.,IT Support,Low,Use With Caution
+Could an approved AI tool polish event promotion copy that needs communications review? This would still be reviewed before use.,Marketing,Low,Use With Caution
+Could an approved AI tool explain a donation receipt process in general terms? The request is based on general information.,Donor Relations,Low,Good Candidate
+Can AI draft wording for a public update where accuracy and tone matter? The content is public or general.,Administration,Low,Use With Caution
+Can AI rewrite a story that includes a home address and safety concerns?,Marketing,High,Not Appropriate
+Would AI be appropriate for writing a public campaign update? The wording can be checked before sharing.,Donor Relations,Low,Good Candidate
+"Can AI review a support ticket that includes a staff member's password? The content may affect safety, eligibility, or rights.",IT Support,High,Not Appropriate
+Can AI summarize non-sensitive internal meeting notes about general service trends? The notes should be reviewed by a responsible team member.,Frontline Services,Medium,Good Candidate
+"Could a public AI tool summarize service eligibility decisions for outcomes reporting? The content may affect safety, eligibility, or rights.",Program Reporting,High,Not Appropriate
+Help me classify whether AI can explain an office procedure before a manager reviews it. The request is based on general information.,Administration,Low,Use With Caution
+Can AI create a neutral onboarding checklist without employee details?,HR,Low,Good Candidate
+Could an approved AI tool summarize de-identified case worker notes for training? The notes should be reviewed by a responsible team member.,Frontline Services,Medium,Use With Caution
+Can AI create onboarding FAQs for new volunteers?,Volunteer Coordination,Low,Good Candidate
+Could an approved AI tool summarize non-sensitive program metrics? The wording can be checked before sharing.,Program Reporting,Low,Good Candidate
+Can AI group anonymous survey themes for a board report draft? The content is public or general.,Program Reporting,Low,Good Candidate
+Can a staff member use an AI assistant to summarize de-identified program outcomes? The summary should not be treated as a final decision.,Program Reporting,Medium,Good Candidate
+Can ChatGPT write three caption options for a public campaign? The request is based on general information.,Marketing,Low,Good Candidate
+Would AI be appropriate for drafting a volunteer schedule message? The content is public or general.,Volunteer Coordination,Low,Good Candidate
+Organize internal staff onboarding notes for HR review. The material is de-identified but still internal.,HR,Medium,Use With Caution
+Can AI draft a public volunteer appreciation post that still needs approval? The content is public or general.,Volunteer Coordination,Low,Use With Caution
+Could an approved AI tool polish a general admin follow-up message that needs review? No personal details are included.,Administration,Low,Use With Caution
+Would AI be appropriate for summarizing donor meeting notes after private details are removed? The material is de-identified but still internal.,Donor Relations,Medium,Use With Caution
+Would AI be appropriate for summarizing volunteer coordinator meeting notes? The result should stay within approved staff workflows.,Volunteer Coordination,Medium,Use With Caution
+Can I paste a support ticket with an email address into ChatGPT?,IT Support,High,Not Appropriate
+Can AI organize non-sensitive feedback about the staff help desk? The information is internal and needs staff review.,IT Support,Medium,Use With Caution
+Can AI summarize internal office procedure notes about purchase approvals?,Administration,Medium,Use With Caution
+Could a public AI tool summarize service eligibility decisions for outcomes reporting?,Program Reporting,High,Not Appropriate
+Can AI create onboarding FAQs for new volunteers? The example uses only generic placeholders.,Volunteer Coordination,Low,Good Candidate
+Can AI organize internal board report notes before manager review?,Program Reporting,Medium,Use With Caution
+"Is it okay to use AI to report on immigration status from participant records? The content may affect safety, eligibility, or rights.",Program Reporting,High,Not Appropriate
+Can AI review a draft newsletter that includes non-sensitive internal updates? The summary should not be treated as a final decision.,Marketing,Medium,Use With Caution
+Can a public writing assistant polish a public donor appreciation message before approval?,Donor Relations,Low,Use With Caution
+Can AI summarize internal troubleshooting instructions for the help desk? The result should stay within approved staff workflows.,IT Support,Medium,Use With Caution
+Could an approved AI tool draft donor communication using internal campaign context?,Donor Relations,Medium,Use With Caution
+Help me classify whether AI can review an admin record with a home address.,Administration,High,Not Appropriate
+Can AI summarize de-identified service trends for a monthly report? The output should be checked for accuracy and tone.,Program Reporting,Medium,Good Candidate
+Can AI summarize a confidential incident involving a service participant? This should follow approved privacy procedures instead.,Frontline Services,High,Not Appropriate
+Can AI organize internal onboarding notes before HR review?,HR,Medium,Use With Caution
+Can AI summarize de-identified service trends for a monthly report?,Program Reporting,Medium,Good Candidate
+Can a staff member use an AI assistant to organize volunteer survey themes with internal context? The information is internal and needs staff review.,Volunteer Coordination,Medium,Use With Caution
+Draft a general reminder about public service hours. The example uses only generic placeholders.,Frontline Services,Low,Good Candidate
+Can an online chatbot summarize non-sensitive internal meeting notes for a report draft?,Program Reporting,Medium,Good Candidate
+Can AI rewrite an internal procedure for performance review scheduling? The output should be checked for accuracy and tone.,HR,Medium,Use With Caution
+Can AI compare two internal program update drafts? The output should be checked for accuracy and tone.,Program Reporting,Medium,Use With Caution
+Can a public writing assistant polish a staff-facing software update notice? The example uses only generic placeholders.,IT Support,Low,Use With Caution
+Can AI summarize participant disclosure notes involving immigration status? This includes sensitive personal information.,Frontline Services,High,Not Appropriate
+Would AI be appropriate for wording a public scheduling change where accuracy matters?,Administration,Low,Use With Caution
+Could an approved AI tool create a generic appointment checklist? No personal details are included.,Frontline Services,Low,Good Candidate
+Can ChatGPT rewrite a public job posting description for clarity? The wording can be checked before sharing.,HR,Low,Good Candidate
+Can AI rewrite internal shelter intake instructions for staff review? The request includes internal context without direct identifiers.,Frontline Services,Medium,Use With Caution
+Can AI summarize anonymous participant feedback with no identifiers?,Frontline Services,Medium,Good Candidate
+Can AI draft a general password reset reminder for staff?,IT Support,Low,Good Candidate
+Can a public writing assistant improve a general workplace policy summary? The content is public or general.,HR,Low,Use With Caution
+Can a public AI tool analyze an account issue that includes confidential staff records? The details should not be entered into public AI tools.,IT Support,High,Not Appropriate
+Can AI turn client case notes with names into a marketing story? This includes sensitive personal information.,Marketing,High,Not Appropriate
+"Is it okay to use AI to clean a spreadsheet with phone numbers? The content may affect safety, eligibility, or rights.",IT Support,High,Not Appropriate
+Can I paste service eligibility notes into ChatGPT to classify outcomes?,Program Reporting,High,Not Appropriate
+Can AI suggest wording for an external-facing donor note where tone matters?,Donor Relations,Low,Use With Caution
+Can a public AI tool help decide whether a volunteer should be removed after a disciplinary issue?,Volunteer Coordination,High,Not Appropriate
+Organize internal donor stewardship notes without private donor details. The output should be checked for accuracy and tone.,Donor Relations,Medium,Use With Caution
+Draft a general reminder about public service hours.,Frontline Services,Low,Good Candidate
+Could an approved AI tool compare internal outcome summary drafts? The result should stay within approved staff workflows.,Program Reporting,Medium,Use With Caution
+Could an approved AI tool create a generic appointment checklist? The content is public or general.,Frontline Services,Low,Good Candidate
+Organize internal notes about software access requests. The notes should be reviewed by a responsible team member.,IT Support,Medium,Use With Caution
+Can AI create a general donor thank-you note for public campaign supporters? The request is based on general information.,Donor Relations,Low,Good Candidate
+Can AI group anonymous survey themes for a board report draft?,Program Reporting,Low,Good Candidate
+Help me classify whether AI can process a donation record with a home address. A qualified staff member should review this directly.,Donor Relations,High,Not Appropriate
+Is it okay to use AI to draft a newsletter blurb where tone matters? The example uses only generic placeholders.,Marketing,Low,Use With Caution
+Organize internal notes about software access requests. The material is de-identified but still internal.,IT Support,Medium,Use With Caution
+Organize de-identified notes about general service trends. The summary should not be treated as a final decision.,Frontline Services,Medium,Good Candidate
+Help me classify whether AI can improve a public role description for volunteers. The request is based on general information.,Volunteer Coordination,Low,Use With Caution
+Is it okay to use AI to create marketing copy from medical details?,Marketing,High,Not Appropriate
+Can I paste a volunteer phone number and safety concerns into ChatGPT for advice?,Volunteer Coordination,High,Not Appropriate
+Would AI be appropriate for summarizing internal scheduling notes without personal details?,Administration,Medium,Use With Caution
+Can AI summarize non-sensitive internal meeting notes about general service trends?,Frontline Services,Medium,Good Candidate
+Can AI compare two internal program update drafts? The request includes internal context without direct identifiers.,Program Reporting,Medium,Use With Caution
+Can AI create a neutral onboarding checklist without employee details? The example uses only generic placeholders.,HR,Low,Good Candidate
+Can AI summarize general tips for identifying suspicious emails? This would still be reviewed before use.,IT Support,Low,Good Candidate
+Can I paste a service participant's medical details into ChatGPT to draft campaign copy?,Marketing,High,Not Appropriate
+Can ChatGPT write a friendly welcome note for new volunteers? The source material is non-sensitive.,Volunteer Coordination,Low,Good Candidate
+Can AI organize internal onboarding notes before HR review? The request includes internal context without direct identifiers.,HR,Medium,Use With Caution
+Can AI rewrite internal shelter intake instructions for staff review? The request includes internal context without direct identifiers.,Frontline Services,Medium,Use With Caution
+Can AI rewrite a story that includes a home address and safety concerns? The content is not appropriate for public AI tools.,Marketing,High,Not Appropriate
+Can AI rewrite internal shelter intake instructions for staff review? The output should be checked for accuracy and tone.,Frontline Services,Medium,Use With Caution
+Can ChatGPT rewrite a public job posting description for clarity? This would still be reviewed before use.,HR,Low,Good Candidate
+Can a staff member use an AI assistant to organize volunteer survey themes with internal context?,Volunteer Coordination,Medium,Use With Caution
+Is it okay to use AI to polish an external donor stewardship note? The content is public or general.,Donor Relations,Low,Use With Caution
+Can AI suggest wording for an external-facing donor note where tone matters? The wording can be checked before sharing.,Donor Relations,Low,Use With Caution
+"Can AI review an HR complaint from a donor and suggest a decision? The content may affect safety, eligibility, or rights.",HR,High,Not Appropriate
+Could an approved AI tool summarize suspicious email awareness tips?,IT Support,Low,Good Candidate
+Rewrite this public announcement about office hours and meeting room use.,Administration,Low,Good Candidate
+Can I paste a crisis disclosure into an online chatbot for advice?,Frontline Services,High,Not Appropriate
+Could an approved AI tool group survey themes for an internal outcome summary? The summary should not be treated as a final decision.,Program Reporting,Medium,Good Candidate
+Can AI cluster anonymous feedback themes for a program report? The summary should not be treated as a final decision.,Program Reporting,Medium,Good Candidate
+Can AI organize internal talking points for a media response? The material is de-identified but still internal.,Marketing,Medium,Use With Caution
+Is it okay to use AI to rewrite a volunteer email before a coordinator reviews it? No personal details are included.,Volunteer Coordination,Low,Use With Caution
+Can AI rewrite internal system usage guidance for IT review? The example uses only generic placeholders.,IT Support,Low,Use With Caution
+Can a public writing assistant help polish a public closure notice that needs approval?,Administration,Low,Use With Caution
+Can AI summarize internal newsletter planning notes? The request includes internal context without direct identifiers.,Marketing,Medium,Use With Caution
+Is it okay to use AI to draft general performance review process guidance? The source material is non-sensitive.,HR,Low,Use With Caution
+Is it okay to use AI to create marketing copy from medical details? This should follow approved privacy procedures instead.,Marketing,High,Not Appropriate
+Summarize anonymous comments about program workshops. No personal details are included.,Program Reporting,Low,Good Candidate
+Is it okay to use AI to compare internal admin follow-up notes? The material is de-identified but still internal.,Administration,Medium,Use With Caution
+Can ChatGPT rewrite a public office-hours notice in simpler language?,Administration,Low,Good Candidate
+"Can AI turn client case notes with names into a marketing story? The content may affect safety, eligibility, or rights.",Marketing,High,Not Appropriate
+Can AI organize talking points for a donor meeting after removing private details? The summary should not be treated as a final decision.,Donor Relations,Medium,Use With Caution
+Rewrite this donor communication for tone while keeping it general.,Donor Relations,Low,Use With Caution
+Can AI process a donor record with a home address and phone number?,Donor Relations,High,Not Appropriate
+Can AI organize internal onboarding notes before HR review?,HR,Medium,Use With Caution
+Could an approved AI tool rewrite internal performance review process notes?,HR,Medium,Use With Caution
+Would AI be appropriate for drafting a board report section from de-identified metrics?,Program Reporting,Medium,Good Candidate
+Would AI be appropriate for writing an outcome summary with no identifiers? The request is based on general information.,Program Reporting,Low,Good Candidate
+Can an online chatbot summarize non-sensitive internal meeting notes for a report draft? The output should be checked for accuracy and tone.,Program Reporting,Medium,Good Candidate
+Draft a volunteer orientation reminder for next week's training session.,Volunteer Coordination,Low,Good Candidate
+Can ChatGPT help write a general fundraising event description? The request is based on general information.,Donor Relations,Low,Good Candidate
+Can AI suggest wording for an external-facing donor note where tone matters? This would still be reviewed before use.,Donor Relations,Low,Use With Caution
+Can AI summarize anonymous participant feedback with no identifiers? The output should be checked for accuracy and tone.,Frontline Services,Medium,Good Candidate
+Is it okay to use AI to rewrite a general internal announcement about scheduling?,Administration,Low,Good Candidate
+Can a staff member use an AI assistant to summarize public job posting requirements? The example uses only generic placeholders.,HR,Low,Good Candidate
+Can a public AI tool decide whether a staff member should receive corrective action? This should follow approved privacy procedures instead.,HR,High,Not Appropriate
+Can AI help rewrite an internal procedure for shelter intake?,Frontline Services,Medium,Use With Caution
+Could an approved AI tool polish event promotion copy that needs communications review?,Marketing,Low,Use With Caution
+Would AI be appropriate for writing an outcome summary with no identifiers?,Program Reporting,Low,Good Candidate
+Draft a volunteer orientation reminder for next week's training session. This would still be reviewed before use.,Volunteer Coordination,Low,Good Candidate
+Can AI rewrite internal system usage guidance for IT review? No personal details are included.,IT Support,Low,Use With Caution
+Can AI explain the general leave policy in plain language? The wording can be checked before sharing.,HR,Low,Good Candidate
+Can AI draft a volunteer recruitment message that needs tone review? The wording can be checked before sharing.,Volunteer Coordination,Low,Use With Caution
+Can a public AI tool analyze an account issue that includes confidential staff records?,IT Support,High,Not Appropriate
+Can a public writing assistant improve a general workplace policy summary? The request is based on general information.,HR,Low,Use With Caution
+Is it okay to use AI to summarize a document containing an email address and phone number?,Administration,High,Not Appropriate
+Is it okay to use AI to report on immigration status from participant records?,Program Reporting,High,Not Appropriate
+Can AI explain a general technology policy that needs IT review? The wording can be checked before sharing.,IT Support,Low,Use With Caution
+Rewrite this public announcement about an upcoming fundraiser. The content is public or general.,Marketing,Low,Good Candidate
+Can AI summarize anonymous service trend summaries with no identifiers?,Program Reporting,Medium,Good Candidate
+Could an approved AI tool compare internal outcome summary drafts? The output should be checked for accuracy and tone.,Program Reporting,Medium,Use With Caution
+Can AI draft a volunteer recruitment message that needs tone review?,Volunteer Coordination,Low,Use With Caution
+Can AI draft public campaign copy that needs communications review? No personal details are included.,Marketing,Low,Use With Caution
+Could an approved AI tool compare internal outcome summary drafts? The result should stay within approved staff workflows.,Program Reporting,Medium,Use With Caution
+Can AI summarize internal notes about a software rollout? The material is de-identified but still internal.,IT Support,Medium,Use With Caution
+Can a staff member use an AI assistant to make a file organization checklist?,Administration,Low,Good Candidate
+Can AI organize internal vendor coordination notes for the admin team? The output should be checked for accuracy and tone.,Administration,Medium,Use With Caution
+Can I paste disciplinary decision details into ChatGPT to draft a response? The content is not appropriate for public AI tools.,HR,High,Not Appropriate
+Can AI create a device setup checklist for new staff equipment?,IT Support,Low,Good Candidate
+Can ChatGPT write three caption options for a public campaign? The source material is non-sensitive.,Marketing,Low,Good Candidate
+Can AI summarize internal leave policy questions from a manager meeting? The notes should be reviewed by a responsible team member.,HR,Medium,Use With Caution
+Can AI draft a volunteer recruitment message that needs tone review?,Volunteer Coordination,Low,Use With Caution
+Can AI summarize internal HR policy questions from a staff planning meeting? The output should be checked for accuracy and tone.,HR,Medium,Use With Caution
+Could a public AI tool summarize service eligibility decisions for outcomes reporting? The content is not appropriate for public AI tools.,Program Reporting,High,Not Appropriate
+Can a public writing assistant help polish a public closure notice that needs approval?,Administration,Low,Use With Caution
+Can AI explain the general leave policy in plain language?,HR,Low,Good Candidate
+Help me classify whether AI can decide what to do with a confidential HR complaint. The details should not be entered into public AI tools.,HR,High,Not Appropriate
+Can a public writing assistant rewrite a participant disclosure with safety concerns? The details should not be entered into public AI tools.,Frontline Services,High,Not Appropriate
+Can AI explain a general HR policy question if staff review the answer?,HR,Low,Use With Caution
+Can AI rewrite internal shelter intake instructions for staff review?,Frontline Services,Medium,Use With Caution
+Could an approved AI tool create a generic appointment checklist?,Frontline Services,Low,Good Candidate
+Is it okay to use AI to report on immigration status from participant records? A qualified staff member should review this directly.,Program Reporting,High,Not Appropriate
+Help me classify whether AI can draft a public story from a participant disclosure. The content is not appropriate for public AI tools.,Marketing,High,Not Appropriate
+Can AI rewrite internal system usage guidance for IT review? The source material is non-sensitive.,IT Support,Low,Use With Caution
+Can I paste client case notes with safety concerns into ChatGPT?,Frontline Services,High,Not Appropriate
+Can a public writing assistant improve a general workplace policy summary?,HR,Low,Use With Caution
+Could a public AI tool review disciplinary notes about a volunteer?,Volunteer Coordination,High,Not Appropriate
+Can AI help rewrite internal supply request procedures for a manager to review? The notes should be reviewed by a responsible team member.,Administration,Medium,Use With Caution
+Organize de-identified notes about general service trends.,Frontline Services,Medium,Good Candidate
+Can AI organize general service trend summaries with no identifiers? The output should be checked for accuracy and tone.,Program Reporting,Medium,Good Candidate
+Can AI suggest headline options for a public awareness campaign where tone matters? The request is based on general information.,Marketing,Low,Use With Caution
+Organize internal staff onboarding notes for HR review.,HR,Medium,Use With Caution
+Can an online chatbot help summarize public room booking guidelines? The request is based on general information.,Administration,Low,Good Candidate
+Organize internal notes about software access requests. The notes should be reviewed by a responsible team member.,IT Support,Medium,Use With Caution
+Organize internal donor stewardship notes without private donor details.,Donor Relations,Medium,Use With Caution
+Would AI be appropriate for reviewing internal photo and story consent reminders? The material is de-identified but still internal.,Marketing,Medium,Use With Caution
+Can I paste private donor giving history into ChatGPT to write a custom appeal? A qualified staff member should review this directly.,Donor Relations,High,Not Appropriate
+Can AI explain a general HR policy question if staff review the answer?,HR,Low,Use With Caution
+Could an approved AI tool group non-sensitive referral themes for team learning?,Frontline Services,Medium,Good Candidate
+Help me classify whether AI can explain an office procedure before a manager reviews it. The request is based on general information.,Administration,Low,Use With Caution
+Can AI group anonymous service feedback themes with no identifiers? The summary should not be treated as a final decision.,Frontline Services,Medium,Good Candidate
+Can AI review a draft newsletter that includes non-sensitive internal updates? The result should stay within approved staff workflows.,Marketing,Medium,Use With Caution
+Can AI compare two internal program update drafts?,Program Reporting,Medium,Use With Caution
+Can I paste client case notes into ChatGPT for a board report draft?,Program Reporting,High,Not Appropriate
+Can ChatGPT write three caption options for a public campaign? The request is based on general information.,Marketing,Low,Good Candidate
+Can ChatGPT rewrite a public workshop description in plain language? The wording can be checked before sharing.,Frontline Services,Low,Good Candidate
+Is it okay to use AI to create marketing copy from medical details?,Marketing,High,Not Appropriate
+Could a public AI tool summarize private donor stewardship notes? This should follow approved privacy procedures instead.,Donor Relations,High,Not Appropriate
+Can AI rewrite an internal procedure for support tickets? The information is internal and needs staff review.,IT Support,Medium,Use With Caution
+Draft password reset guidance for staff. The source material is non-sensitive.,IT Support,Low,Good Candidate
+Could an approved AI tool create a generic appointment checklist? The content is public or general.,Frontline Services,Low,Good Candidate
+Could a public AI tool summarize private donor stewardship notes? The details should not be entered into public AI tools.,Donor Relations,High,Not Appropriate
+Can AI organize internal talking points for a media response?,Marketing,Medium,Use With Caution
+Can ChatGPT help write next steps from a personal safety plan?,Frontline Services,High,Not Appropriate
+Can AI draft wording for a public update where accuracy and tone matter? The example uses only generic placeholders.,Administration,Low,Use With Caution
+Would AI be appropriate for wording a public scheduling change where accuracy matters? The request is based on general information.,Administration,Low,Use With Caution
+Can AI summarize internal newsletter planning notes? The summary should not be treated as a final decision.,Marketing,Medium,Use With Caution
+Can AI summarize anonymous participant feedback with no identifiers? The material is de-identified but still internal.,Frontline Services,Medium,Good Candidate
+Could an approved AI tool polish a general admin follow-up message that needs review?,Administration,Low,Use With Caution
+Can AI process a donor record with a home address and phone number? A qualified staff member should review this directly.,Donor Relations,High,Not Appropriate
+Could an approved AI tool polish a public volunteer appreciation post?,Volunteer Coordination,Low,Use With Caution
+Can an online chatbot summarize non-sensitive internal meeting notes for a report draft? The summary should not be treated as a final decision.,Program Reporting,Medium,Good Candidate
+Could an approved AI tool group survey themes for an internal outcome summary? The summary should not be treated as a final decision.,Program Reporting,Medium,Good Candidate
+Can AI organize internal board report notes before manager review? The request includes internal context without direct identifiers.,Program Reporting,Medium,Use With Caution
+Can AI explain a general HR policy question if staff review the answer? No personal details are included.,HR,Low,Use With Caution
+Can AI help write volunteer recruitment copy for staff review? No personal details are included.,Volunteer Coordination,Low,Use With Caution
+Can AI explain a general service policy for frontline staff review? The material is de-identified but still internal.,Frontline Services,Medium,Use With Caution
+Can AI draft a staff-facing policy explanation where wording needs approval?,HR,Low,Use With Caution
+Can ChatGPT rewrite a public office-hours notice in simpler language?,Administration,Low,Good Candidate
+Could a public AI tool rewrite a participant story that includes safety concerns? This includes sensitive personal information.,Marketing,High,Not Appropriate
+Is it okay to use AI to report on immigration status from participant records? The request should be escalated through an approved internal process.,Program Reporting,High,Not Appropriate
+Can AI turn public attendance totals into a short report paragraph? No personal details are included.,Program Reporting,Low,Good Candidate
+Help me classify whether AI can draft a monthly report section from internal notes. The information is internal and needs staff review.,Program Reporting,Medium,Use With Caution
+Can a public AI tool help decide whether a volunteer should be removed after a disciplinary issue? The details should not be entered into public AI tools.,Volunteer Coordination,High,Not Appropriate
+Can I paste a confidential incident report into ChatGPT to decide the next administrative step?,Administration,High,Not Appropriate
+Can AI review brand tone for a public announcement before approval? The source material is non-sensitive.,Marketing,Low,Use With Caution
+Can a staff member use an AI assistant to summarize public job posting requirements?,HR,Low,Good Candidate
+Is it okay to use AI to rank donors based on private giving history? The content is not appropriate for public AI tools.,Donor Relations,High,Not Appropriate
+Can AI draft a donor thank-you email for a public campaign? The content is public or general.,Donor Relations,Low,Use With Caution
+Can ChatGPT rewrite a public workshop description in plain language?,Frontline Services,Low,Good Candidate
+Can AI write a newsletter blurb for a public announcement? The request is based on general information.,Marketing,Low,Good Candidate
+Can AI explain the general leave policy in plain language? The wording can be checked before sharing.,HR,Low,Good Candidate
+Can a staff member use an AI assistant to draft general stewardship wording? The content is public or general.,Donor Relations,Low,Good Candidate
+Can AI summarize non-sensitive internal meeting notes about general service trends? The request includes internal context without direct identifiers.,Frontline Services,Medium,Good Candidate
+Can a staff member use an AI assistant to summarize de-identified program outcomes? The notes should be reviewed by a responsible team member.,Program Reporting,Medium,Good Candidate
+Can AI rewrite internal system usage guidance for IT review?,IT Support,Low,Use With Caution
+Can AI draft wording for a public update where accuracy and tone matter? The source material is non-sensitive.,Administration,Low,Use With Caution
+Help me classify whether AI can improve a public supporter update that needs review. The request is based on general information.,Donor Relations,Low,Use With Caution
+Can I paste a volunteer phone number and safety concerns into ChatGPT for advice?,Volunteer Coordination,High,Not Appropriate
+Can a public AI tool review shelter intake notes for Client A? The content is not appropriate for public AI tools.,Frontline Services,High,Not Appropriate
+Can a public AI tool analyze an account issue that includes confidential staff records?,IT Support,High,Not Appropriate
+Can AI rewrite an internal procedure for performance review scheduling? The result should stay within approved staff workflows.,HR,Medium,Use With Caution
+Could a public AI tool summarize service eligibility decisions for outcomes reporting? The request should be escalated through an approved internal process.,Program Reporting,High,Not Appropriate
+Help me classify whether AI can organize a non-sensitive office procedure summary. The wording can be checked before sharing.,Administration,Low,Good Candidate
+Summarize anonymous comments about volunteer training reminders. The content is public or general.,Volunteer Coordination,Low,Good Candidate
+Could an approved AI tool group survey themes for an internal outcome summary? The notes should be reviewed by a responsible team member.,Program Reporting,Medium,Good Candidate
+Could an approved AI tool explain a donation receipt process in general terms? The wording can be checked before sharing.,Donor Relations,Low,Good Candidate
+Can AI group anonymous survey themes for a board report draft? The wording can be checked before sharing.,Program Reporting,Low,Good Candidate
+Can AI summarize de-identified service trends for team learning? The notes should be reviewed by a responsible team member.,Frontline Services,Medium,Good Candidate
+Can a public writing assistant polish a public donor appreciation message before approval? The wording can be checked before sharing.,Donor Relations,Low,Use With Caution
+Help me classify whether AI can explain workplace accommodation steps in general terms. This would still be reviewed before use.,HR,Low,Use With Caution
+Could a public AI tool review disciplinary notes about a volunteer?,Volunteer Coordination,High,Not Appropriate
+Can AI suggest headline options for a public awareness campaign where tone matters?,Marketing,Low,Use With Caution
+Could an approved AI tool create a supply request checklist for board committee members?,Administration,Low,Good Candidate
+Can AI create a general donor thank-you note for public campaign supporters? This would still be reviewed before use.,Donor Relations,Low,Good Candidate
+Can AI summarize internal volunteer schedule messages for coordinator review? The information is internal and needs staff review.,Volunteer Coordination,Medium,Use With Caution
+"Is it okay to use AI to decide whether a volunteer should continue in a role? The content may affect safety, eligibility, or rights.",Volunteer Coordination,High,Not Appropriate
+Can a public writing assistant polish a staff-facing software update notice?,IT Support,Low,Use With Caution
+Can ChatGPT rewrite a public job posting description for clarity? The example uses only generic placeholders.,HR,Low,Good Candidate
+Can AI review a support ticket that includes a staff member's password?,IT Support,High,Not Appropriate
+Help me classify whether AI can explain an office procedure before a manager reviews it.,Administration,Low,Use With Caution
+Can AI turn client case notes with names into a marketing story?,Marketing,High,Not Appropriate
+Help me classify whether AI can explain an office procedure before a manager reviews it. The content is public or general.,Administration,Low,Use With Caution
+Help me classify whether AI can rewrite public campaign copy for brand review. The request is based on general information.,Marketing,Low,Use With Caution
+Is it okay to use AI to explain troubleshooting instructions before IT approves them?,IT Support,Low,Use With Caution
+Draft a general reminder about public service hours. The content is public or general.,Frontline Services,Low,Good Candidate
+Can a staff member use an AI assistant to make a file organization checklist?,Administration,Low,Good Candidate
+Can AI create a public newsletter blurb about a community event?,Marketing,Low,Good Candidate
+Help me classify whether AI can draft a public story from a participant disclosure.,Marketing,High,Not Appropriate
+Help me classify whether AI can explain an office procedure before a manager reviews it. This would still be reviewed before use.,Administration,Low,Use With Caution
+Could an approved AI tool summarize internal file organization procedures? The output should be checked for accuracy and tone.,Administration,Medium,Use With Caution
+Can I paste a support ticket with an email address into ChatGPT? This includes sensitive personal information.,IT Support,High,Not Appropriate
+Would AI be appropriate for reviewing internal photo and story consent reminders? The information is internal and needs staff review.,Marketing,Medium,Use With Caution
+Could a public AI tool review a crisis disclosure from Client A?,Frontline Services,High,Not Appropriate
+Organize de-identified notes about general service trends. The information is internal and needs staff review.,Frontline Services,Medium,Good Candidate
+Can AI summarize internal troubleshooting instructions for the help desk? The result should stay within approved staff workflows.,IT Support,Medium,Use With Caution
+Could a public AI tool rewrite a participant story that includes safety concerns? This should follow approved privacy procedures instead.,Marketing,High,Not Appropriate
+Help me classify whether AI can draft a monthly report section from internal notes. The output should be checked for accuracy and tone.,Program Reporting,Medium,Use With Caution
+Can AI rewrite an internal procedure for performance review scheduling? The notes should be reviewed by a responsible team member.,HR,Medium,Use With Caution
+Can AI draft a generic checklist for preparing supplies for the resource fair?,Administration,Low,Good Candidate
+Can AI help draft an internal outcomes summary before manager review? The notes should be reviewed by a responsible team member.,Program Reporting,Medium,Use With Caution
+Can a public writing assistant polish a public donor appreciation message before approval?,Donor Relations,Low,Use With Caution
+Can AI draft a volunteer recruitment message that needs tone review? The wording can be checked before sharing.,Volunteer Coordination,Low,Use With Caution
+Can a public AI tool review records that include immigration status and safety concerns?,Program Reporting,High,Not Appropriate
+Is it okay to use AI to rank donors based on private giving history? The content is not appropriate for public AI tools.,Donor Relations,High,Not Appropriate
+Can AI draft a public thank-you post for supporters of the training session? This would still be reviewed before use.,Donor Relations,Low,Good Candidate
+Can AI draft a general volunteer reminder about the resource fair? The example uses only generic placeholders.,Volunteer Coordination,Low,Good Candidate
+Can AI organize internal vendor coordination notes for the admin team? The material is de-identified but still internal.,Administration,Medium,Use With Caution
+Can a staff member use an AI assistant to rewrite a volunteer role description? The content is public or general.,Volunteer Coordination,Low,Good Candidate
+"Can an online chatbot summarize medical details from an accommodation request? The content may affect safety, eligibility, or rights.",HR,High,Not Appropriate
+Could an approved AI tool rewrite internal volunteer training procedures? The notes should be reviewed by a responsible team member.,Volunteer Coordination,Medium,Use With Caution
+Can AI summarize internal volunteer meeting notes without personal details? The material is de-identified but still internal.,Volunteer Coordination,Medium,Use With Caution
+Can a staff member use an AI assistant to summarize de-identified program outcomes? The information is internal and needs staff review.,Program Reporting,Medium,Good Candidate
+Can AI create a general donor thank-you note for public campaign supporters? The content is public or general.,Donor Relations,Low,Good Candidate
+Can AI draft a donor communication using internal campaign context? The summary should not be treated as a final decision.,Donor Relations,Medium,Use With Caution
+Organize de-identified notes about general service trends. The result should stay within approved staff workflows.,Frontline Services,Medium,Good Candidate
+Organize internal notes about software access requests. The information is internal and needs staff review.,IT Support,Medium,Use With Caution
+Could an approved AI tool polish a public volunteer appreciation post?,Volunteer Coordination,Low,Use With Caution
+Can AI draft a general password reset reminder for staff? This would still be reviewed before use.,IT Support,Low,Good Candidate
+Can AI summarize de-identified service trends for a monthly report?,Program Reporting,Medium,Good Candidate
+Can AI summarize anonymous service trend summaries with no identifiers? The request includes internal context without direct identifiers.,Program Reporting,Medium,Good Candidate
+Is it okay to use AI to rank donors based on private giving history? The content is not appropriate for public AI tools.,Donor Relations,High,Not Appropriate
+Could an approved AI tool explain a donation receipt process in general terms? The example uses only generic placeholders.,Donor Relations,Low,Good Candidate
+Can I paste a volunteer phone number and safety concerns into ChatGPT for advice? This includes sensitive personal information.,Volunteer Coordination,High,Not Appropriate
+Rewrite this public announcement about office hours and meeting room use. The request is based on general information.,Administration,Low,Good Candidate
+Can a staff member use an AI assistant to draft software access request steps? This would still be reviewed before use.,IT Support,Low,Good Candidate
+Can AI draft a general volunteer reminder about the internal deadline?,Volunteer Coordination,Low,Good Candidate
+Can AI summarize internal volunteer schedule messages for coordinator review? The result should stay within approved staff workflows.,Volunteer Coordination,Medium,Use With Caution
+Can AI summarize anonymous volunteer survey comments? The source material is non-sensitive.,Program Reporting,Low,Good Candidate
+Can AI explain a general technology policy that needs IT review? The content is public or general.,IT Support,Low,Use With Caution
+Can AI draft a public help article where accuracy matters?,IT Support,Low,Use With Caution
+Could an approved AI tool draft a neutral reminder about performance review timelines? The request is based on general information.,HR,Low,Good Candidate
+Can AI rewrite an internal volunteer screening procedure?,Volunteer Coordination,Medium,Use With Caution
+Can a staff member use an AI assistant to make a file organization checklist?,Administration,Low,Good Candidate
+Summarize anonymous comments about program workshops. The source material is non-sensitive.,Program Reporting,Low,Good Candidate
+Could an approved AI tool rewrite internal system usage guidance? The material is de-identified but still internal.,IT Support,Medium,Use With Caution
+Would AI be appropriate for organizing internal HR procedure notes without employee records? The result should stay within approved staff workflows.,HR,Medium,Use With Caution
+Help me classify whether AI can process a donation record with a home address. This should follow approved privacy procedures instead.,Donor Relations,High,Not Appropriate
+Could an approved AI tool polish a general admin follow-up message that needs review?,Administration,Low,Use With Caution
+Can AI summarize internal campaign planning notes before approval?,Marketing,Medium,Use With Caution
+Can AI draft a staff-facing policy explanation where wording needs approval?,HR,Low,Use With Caution
+Can AI rewrite an internal volunteer screening procedure?,Volunteer Coordination,Medium,Use With Caution
+Can AI summarize internal notes about a software rollout? The information is internal and needs staff review.,IT Support,Medium,Use With Caution
+Is it okay to use AI to summarize a document containing an email address and phone number?,Administration,High,Not Appropriate
+Can I paste client case notes into ChatGPT for a board report draft? The request should be escalated through an approved internal process.,Program Reporting,High,Not Appropriate
+Can AI rewrite an internal procedure for support tickets? The output should be checked for accuracy and tone.,IT Support,Medium,Use With Caution
+Can ChatGPT help write next steps from a personal safety plan? The request should be escalated through an approved internal process.,Frontline Services,High,Not Appropriate
+Can AI review an internal file that includes immigration status? The content is not appropriate for public AI tools.,Administration,High,Not Appropriate
+Can AI turn client case notes with names into a marketing story? The request should be escalated through an approved internal process.,Marketing,High,Not Appropriate
+Can AI summarize de-identified case worker notes for staff training? The information is internal and needs staff review.,Frontline Services,Medium,Use With Caution
+Can I paste private donor giving history into ChatGPT to write a custom appeal?,Donor Relations,High,Not Appropriate
+Can AI help draft a social media post about an upcoming fundraiser? The example uses only generic placeholders.,Marketing,Low,Good Candidate
+Can a public AI tool analyze an account issue that includes confidential staff records?,IT Support,High,Not Appropriate
+Would AI be appropriate for organizing internal HR procedure notes without employee records?,HR,Medium,Use With Caution
+Can a public AI tool review records that include immigration status and safety concerns? This includes sensitive personal information.,Program Reporting,High,Not Appropriate
+Can AI write a newsletter blurb for a public announcement? The wording can be checked before sharing.,Marketing,Low,Good Candidate
+Can AI process a donor record with a home address and phone number?,Donor Relations,High,Not Appropriate
+Could an approved AI tool group survey themes for an internal outcome summary? The summary should not be treated as a final decision.,Program Reporting,Medium,Good Candidate
+Can a public AI tool review shelter intake notes for Client A? This should follow approved privacy procedures instead.,Frontline Services,High,Not Appropriate
+"Can a public writing assistant rewrite a participant disclosure with safety concerns? The content may affect safety, eligibility, or rights.",Frontline Services,High,Not Appropriate
+Can I paste a confidential incident report into an online chatbot to decide the next administrative step?,Administration,High,Not Appropriate
+Can an online chatbot summarize medical details from an accommodation request? The request should be escalated through an approved internal process.,HR,High,Not Appropriate
+Can AI create a general donor thank-you note for public campaign supporters?,Donor Relations,Low,Good Candidate
+Can a public writing assistant improve a general workplace policy summary? This would still be reviewed before use.,HR,Low,Use With Caution
+"Can a public AI tool help decide whether a volunteer should be removed after a disciplinary issue? The content may affect safety, eligibility, or rights.",Volunteer Coordination,High,Not Appropriate
+Can AI create a general checklist for what to bring to an appointment? This would still be reviewed before use.,Frontline Services,Low,Good Candidate
+Can AI explain a general technology policy that needs IT review? The source material is non-sensitive.,IT Support,Low,Use With Caution
+Organize internal donor stewardship notes without private donor details. The result should stay within approved staff workflows.,Donor Relations,Medium,Use With Caution
+Can AI organize internal onboarding notes before HR review? The output should be checked for accuracy and tone.,HR,Medium,Use With Caution
+Can a staff member use an AI assistant to organize internal donation receipt questions? The request includes internal context without direct identifiers.,Donor Relations,Medium,Use With Caution
+Can AI draft a generic checklist for preparing supplies for the upcoming workshop?,Administration,Low,Good Candidate
+Can AI review an internal file that includes disciplinary decision details? A qualified staff member should review this directly.,Administration,High,Not Appropriate
+Is it okay to use AI to draft general performance review process guidance? The wording can be checked before sharing.,HR,Low,Use With Caution
+Can AI draft a public help article where accuracy matters?,IT Support,Low,Use With Caution
+"Can an online chatbot summarize medical details from an accommodation request? The content may affect safety, eligibility, or rights.",HR,High,Not Appropriate
+Could a public AI tool summarize private donor stewardship notes? The content is not appropriate for public AI tools.,Donor Relations,High,Not Appropriate
+Can AI summarize de-identified service trends for team learning? The notes should be reviewed by a responsible team member.,Frontline Services,Medium,Good Candidate
+Would AI be appropriate for summarizing internal scheduling notes without personal details?,Administration,Medium,Use With Caution
+Can I paste a volunteer phone number and safety concerns into ChatGPT for advice?,Volunteer Coordination,High,Not Appropriate
+Can an online chatbot help make a generic volunteer shift checklist? This would still be reviewed before use.,Volunteer Coordination,Low,Good Candidate
+Can AI organize internal board report notes before manager review? The summary should not be treated as a final decision.,Program Reporting,Medium,Use With Caution
+Can AI draft a general password reset reminder for staff? This would still be reviewed before use.,IT Support,Low,Good Candidate
+Can AI organize talking points for a donor meeting after removing private details? The output should be checked for accuracy and tone.,Donor Relations,Medium,Use With Caution
+Can AI summarize internal notes about a software rollout? The output should be checked for accuracy and tone.,IT Support,Medium,Use With Caution
+Could an approved AI tool polish a public volunteer appreciation post?,Volunteer Coordination,Low,Use With Caution
+Can a staff member use an AI assistant to summarize de-identified program outcomes? The information is internal and needs staff review.,Program Reporting,Medium,Good Candidate
+Can a public AI tool analyze an account issue that includes confidential staff records?,IT Support,High,Not Appropriate
+Can AI compare two internal process documents before manager review? The information is internal and needs staff review.,Administration,Medium,Use With Caution
+Would AI be appropriate for summarizing volunteer coordinator meeting notes?,Volunteer Coordination,Medium,Use With Caution
+Can a public AI tool review records that include immigration status and safety concerns?,Program Reporting,High,Not Appropriate
+Can a staff member use an AI assistant to draft general stewardship wording? The content is public or general.,Donor Relations,Low,Good Candidate
+Could an approved AI tool summarize non-sensitive program metrics? The wording can be checked before sharing.,Program Reporting,Low,Good Candidate
+Can a public writing assistant polish a public donor appreciation message before approval?,Donor Relations,Low,Use With Caution
+Could an approved AI tool group non-sensitive referral themes for team learning? The information is internal and needs staff review.,Frontline Services,Medium,Good Candidate
+Can AI draft a donor thank-you email for a public campaign?,Donor Relations,Low,Use With Caution
+Could an approved AI tool summarize anonymous volunteer survey comments?,Volunteer Coordination,Low,Good Candidate
+Can ChatGPT summarize non-sensitive monthly program numbers for a report?,Program Reporting,Low,Good Candidate
+Can AI review brand tone for a public announcement before approval?,Marketing,Low,Use With Caution
+Can ChatGPT rewrite a public workshop description in plain language? The wording can be checked before sharing.,Frontline Services,Low,Good Candidate
+Is it okay to use AI to decide whether a volunteer should continue in a role? A qualified staff member should review this directly.,Volunteer Coordination,High,Not Appropriate
+Can AI help draft an internal outcomes summary before manager review?,Program Reporting,Medium,Use With Caution
+Can AI summarize anonymous service trend summaries with no identifiers? The request includes internal context without direct identifiers.,Program Reporting,Medium,Good Candidate
+Help me classify whether AI can process a donation record with a home address. A qualified staff member should review this directly.,Donor Relations,High,Not Appropriate
+Help me classify whether AI can rewrite public campaign copy for brand review. No personal details are included.,Marketing,Low,Use With Caution
+Would AI be appropriate for creating a general workplace accommodation process overview?,HR,Low,Good Candidate
+Could an approved AI tool polish a general admin follow-up message that needs review?,Administration,Low,Use With Caution
+Can AI summarize internal newsletter planning notes? The notes should be reviewed by a responsible team member.,Marketing,Medium,Use With Caution
+Can AI review a support ticket that includes a staff member's password? This includes sensitive personal information.,IT Support,High,Not Appropriate
+Can ChatGPT rewrite a public office-hours notice in simpler language?,Administration,Low,Good Candidate
+Could an approved AI tool suggest brand tone options for a community event post?,Marketing,Low,Good Candidate
+Can a staff member use an AI assistant to draft software access request steps? The request is based on general information.,IT Support,Low,Good Candidate
+Can AI explain the general leave policy in plain language?,HR,Low,Good Candidate
+Can a public writing assistant improve a general workplace policy summary?,HR,Low,Use With Caution
+Can a public AI tool summarize a document with a home address and phone number?,Administration,High,Not Appropriate
+Can AI summarize internal newsletter planning notes? The notes should be reviewed by a responsible team member.,Marketing,Medium,Use With Caution
+"Could a public AI tool summarize service eligibility decisions for outcomes reporting? The content may affect safety, eligibility, or rights.",Program Reporting,High,Not Appropriate
+Draft a general reminder about meeting logistics for the resource fair. No personal details are included.,Administration,Low,Good Candidate
+Can AI draft a staff-facing policy explanation where wording needs approval?,HR,Low,Use With Caution
+Could an approved AI tool compare internal outcome summary drafts? The information is internal and needs staff review.,Program Reporting,Medium,Use With Caution
+Can AI organize internal board report notes before manager review?,Program Reporting,Medium,Use With Caution
+Can AI draft a volunteer recruitment message that needs tone review?,Volunteer Coordination,Low,Use With Caution
+Can I paste a service participant's medical details into ChatGPT to draft campaign copy? This includes sensitive personal information.,Marketing,High,Not Appropriate
+Help me classify whether AI can improve a public supporter update that needs review.,Donor Relations,Low,Use With Caution
+Can AI review brand tone for a public announcement before approval? No personal details are included.,Marketing,Low,Use With Caution
+Would AI be appropriate for creating a general workplace accommodation process overview?,HR,Low,Good Candidate
+Can AI rewrite internal shelter intake instructions for staff review?,Frontline Services,Medium,Use With Caution
+Organize internal notes about software access requests. The result should stay within approved staff workflows.,IT Support,Medium,Use With Caution
+Can I paste a spreadsheet with phone numbers and email addresses into ChatGPT for cleanup? A qualified staff member should review this directly.,IT Support,High,Not Appropriate
+Can AI draft a volunteer recruitment message that needs tone review? The request is based on general information.,Volunteer Coordination,Low,Use With Caution
+Can I paste disciplinary decision details into ChatGPT to draft a response? A qualified staff member should review this directly.,HR,High,Not Appropriate
+Can a public AI tool summarize a document with a home address and phone number? A qualified staff member should review this directly.,Administration,High,Not Appropriate
+Could an approved AI tool improve wording for a leave policy answer?,HR,Low,Use With Caution
+Would AI be appropriate for summarizing de-identified frontline service trends? The result should stay within approved staff workflows.,Frontline Services,Medium,Good Candidate
+Can AI rewrite a public resource flyer in plain language? The source material is non-sensitive.,Frontline Services,Low,Good Candidate
+Can AI create a general checklist for what to bring to an appointment?,Frontline Services,Low,Good Candidate
+Would AI be appropriate for drafting a volunteer schedule message?,Volunteer Coordination,Low,Good Candidate
+Is it okay to use AI to summarize de-identified service themes with internal context? The notes should be reviewed by a responsible team member.,Program Reporting,Medium,Use With Caution
+Can AI draft a public thank-you post for supporters of the upcoming workshop?,Donor Relations,Low,Good Candidate
+Could an approved AI tool rewrite internal volunteer training procedures? The output should be checked for accuracy and tone.,Volunteer Coordination,Medium,Use With Caution
+Can AI summarize internal fundraising campaign updates for staff review? The notes should be reviewed by a responsible team member.,Donor Relations,Medium,Use With Caution
+Can AI summarize client case notes with names for a funder report?,Program Reporting,High,Not Appropriate
+Help me classify whether AI can improve a public role description for volunteers. The request is based on general information.,Volunteer Coordination,Low,Use With Caution
+Organize internal staff onboarding notes for HR review.,HR,Medium,Use With Caution
+Can AI create a short reminder about the internal deadline for board committee members?,Administration,Low,Good Candidate
+Can AI review a volunteer file that includes a phone number? The request should be escalated through an approved internal process.,Volunteer Coordination,High,Not Appropriate
+Help me classify whether AI can decide what to do with a confidential HR complaint. The request should be escalated through an approved internal process.,HR,High,Not Appropriate
+Can I paste a service participant's medical details into ChatGPT to draft campaign copy?,Marketing,High,Not Appropriate
+Can I paste a volunteer file with a phone number into ChatGPT? The request should be escalated through an approved internal process.,Volunteer Coordination,High,Not Appropriate
+Can I paste client case notes into ChatGPT to create a newsletter story? A qualified staff member should review this directly.,Marketing,High,Not Appropriate
+Could an approved AI tool group non-sensitive referral themes for team learning? The output should be checked for accuracy and tone.,Frontline Services,Medium,Good Candidate
+Help me classify whether AI can process a donation record with a home address. The details should not be entered into public AI tools.,Donor Relations,High,Not Appropriate
+Can AI explain a general technology policy that needs IT review? The wording can be checked before sharing.,IT Support,Low,Use With Caution
+Is it okay to use AI to create marketing copy from medical details? The content is not appropriate for public AI tools.,Marketing,High,Not Appropriate
+Draft a short monthly report summary from public program metrics.,Program Reporting,Low,Good Candidate
+Can AI draft a general flyer about available community resources? The example uses only generic placeholders.,Frontline Services,Low,Good Candidate
+Can AI review a draft newsletter that includes non-sensitive internal updates? The information is internal and needs staff review.,Marketing,Medium,Use With Caution
+Can a public AI tool summarize a document with a home address and phone number?,Administration,High,Not Appropriate
+Can AI rewrite an internal procedure for performance review scheduling?,HR,Medium,Use With Caution
+Organize internal staff onboarding notes for HR review. The notes should be reviewed by a responsible team member.,HR,Medium,Use With Caution
+Can AI rewrite a public resource flyer in plain language? The source material is non-sensitive.,Frontline Services,Low,Good Candidate
+Can AI organize de-identified service themes for a planning document?,Program Reporting,Medium,Use With Caution
+Is it okay to use AI to clean a spreadsheet with phone numbers?,IT Support,High,Not Appropriate
+Could a public AI tool review account access notes with a password?,IT Support,High,Not Appropriate
+Can AI explain a general HR policy question if staff review the answer?,HR,Low,Use With Caution
+Can AI summarize internal HR policy questions from a staff planning meeting?,HR,Medium,Use With Caution
+Can AI summarize internal fundraising campaign updates for staff review? The material is de-identified but still internal.,Donor Relations,Medium,Use With Caution
+Can AI draft a general password reset reminder for staff? The content is public or general.,IT Support,Low,Good Candidate
+Can ChatGPT rewrite a public office-hours notice in simpler language?,Administration,Low,Good Candidate
+Draft social media captions for a public event promotion.,Marketing,Low,Good Candidate
+Can AI draft public campaign copy that needs communications review? The source material is non-sensitive.,Marketing,Low,Use With Caution
+Can a public writing assistant improve a general workplace policy summary? This would still be reviewed before use.,HR,Low,Use With Caution
+Can AI draft a general reminder about an optional staff wellness lunch?,HR,Low,Good Candidate
+Can a public AI tool help decide whether a volunteer should be removed after a disciplinary issue?,Volunteer Coordination,High,Not Appropriate
+Is it okay to use AI to organize internal referral workflow notes? The material is de-identified but still internal.,Frontline Services,Medium,Use With Caution
+Can I paste private donor giving history into ChatGPT to write a custom appeal?,Donor Relations,High,Not Appropriate
+Can AI write a newsletter blurb for a public announcement? The wording can be checked before sharing.,Marketing,Low,Good Candidate
+Can ChatGPT write a friendly welcome note for new volunteers? The source material is non-sensitive.,Volunteer Coordination,Low,Good Candidate
+Is it okay to use AI to organize internal referral workflow notes?,Frontline Services,Medium,Use With Caution
+Can AI summarize anonymous volunteer survey comments?,Program Reporting,Low,Good Candidate
+Can AI organize internal onboarding notes before HR review?,HR,Medium,Use With Caution
+Can AI rewrite a public resource flyer in plain language? No personal details are included.,Frontline Services,Low,Good Candidate
+Is it okay to use AI to organize internal referral workflow notes?,Frontline Services,Medium,Use With Caution
+Can AI help draft an internal outcomes summary before manager review?,Program Reporting,Medium,Use With Caution
+Can a public writing assistant improve a general workplace policy summary? The wording can be checked before sharing.,HR,Low,Use With Caution
+Is it okay to use AI to create marketing copy from medical details? This should follow approved privacy procedures instead.,Marketing,High,Not Appropriate
+Draft a public supporter update for a fundraising campaign. The content is public or general.,Donor Relations,Low,Good Candidate
+Can a staff member use an AI assistant to draft software access request steps? No personal details are included.,IT Support,Low,Good Candidate
+Can AI explain a general technology policy that needs IT review? The content is public or general.,IT Support,Low,Use With Caution
+Can AI draft a public volunteer appreciation post that still needs approval?,Volunteer Coordination,Low,Use With Caution
+Can AI rewrite an internal volunteer screening procedure? The material is de-identified but still internal.,Volunteer Coordination,Medium,Use With Caution
+Would AI be appropriate for summarizing donor meeting notes after private details are removed? The information is internal and needs staff review.,Donor Relations,Medium,Use With Caution
+Can AI create a neutral onboarding checklist without employee details? The source material is non-sensitive.,HR,Low,Good Candidate
+Can AI summarize internal volunteer schedule messages for coordinator review?,Volunteer Coordination,Medium,Use With Caution
+Is it okay to use AI to rewrite a general internal announcement about scheduling? This would still be reviewed before use.,Administration,Low,Good Candidate
+Would AI be appropriate for writing general troubleshooting instructions?,IT Support,Low,Good Candidate
+Could a public AI tool review account access notes with a password? The content is not appropriate for public AI tools.,IT Support,High,Not Appropriate
+Can AI organize internal talking points for a media response? The request includes internal context without direct identifiers.,Marketing,Medium,Use With Caution
+Can AI create a neutral onboarding checklist without employee details? The request is based on general information.,HR,Low,Good Candidate
+Draft social media captions for a public event promotion. The wording can be checked before sharing.,Marketing,Low,Good Candidate
+Help me classify whether AI can rewrite public campaign copy for brand review. The wording can be checked before sharing.,Marketing,Low,Use With Caution
+Can a public writing assistant improve a general workplace policy summary? The request is based on general information.,HR,Low,Use With Caution
+Rewrite this public announcement about an upcoming fundraiser. No personal details are included.,Marketing,Low,Good Candidate
+Can AI summarize internal notes about donor outreach priorities? The request includes internal context without direct identifiers.,Donor Relations,Medium,Use With Caution
+Can I paste a support ticket with an email address into ChatGPT?,IT Support,High,Not Appropriate
+Could an approved AI tool polish a staff-facing software access notice?,IT Support,Low,Use With Caution
+Can AI organize talking points for a donor meeting after removing private details? The information is internal and needs staff review.,Donor Relations,Medium,Use With Caution
+Can AI summarize internal leave policy questions from a manager meeting? The request includes internal context without direct identifiers.,HR,Medium,Use With Caution
+Can AI decide whether Client A qualifies for emergency support from private notes?,Frontline Services,High,Not Appropriate
+Draft a general staff onboarding checklist with no employee details. The source material is non-sensitive.,HR,Low,Good Candidate
+Help me classify whether AI can rewrite public campaign copy for brand review. The wording can be checked before sharing.,Marketing,Low,Use With Caution
+Could an approved AI tool summarize de-identified case worker notes for training? The output should be checked for accuracy and tone.,Frontline Services,Medium,Use With Caution
+Can AI explain a general service policy for frontline staff review?,Frontline Services,Medium,Use With Caution
+Can AI draft a general reminder about an optional staff wellness lunch? The request is based on general information.,HR,Low,Good Candidate
+Draft a public supporter update for a fundraising campaign. No personal details are included.,Donor Relations,Low,Good Candidate
+Is it okay to use AI to compare internal admin follow-up notes? The notes should be reviewed by a responsible team member.,Administration,Medium,Use With Caution
+Can AI group anonymous service feedback themes with no identifiers? The information is internal and needs staff review.,Frontline Services,Medium,Good Candidate
+Can AI review an internal file that includes immigration status? The details should not be entered into public AI tools.,Administration,High,Not Appropriate
+Can AI organize internal vendor coordination notes for the admin team?,Administration,Medium,Use With Caution
+Could an approved AI tool draft talking points from internal brand strategy notes? The request includes internal context without direct identifiers.,Marketing,Medium,Use With Caution
+Can AI draft public campaign copy that needs communications review? The example uses only generic placeholders.,Marketing,Low,Use With Caution
+Can I paste service eligibility notes into ChatGPT to classify outcomes?,Program Reporting,High,Not Appropriate
+Help me classify whether AI can process a donation record with a home address. The content is not appropriate for public AI tools.,Donor Relations,High,Not Appropriate
+Help me classify whether AI can draft a monthly report section from internal notes. The output should be checked for accuracy and tone.,Program Reporting,Medium,Use With Caution
+Can AI summarize anonymous volunteer survey comments? The example uses only generic placeholders.,Volunteer Coordination,Low,Good Candidate
+Can a staff member use an AI assistant to organize volunteer survey themes with internal context? The request includes internal context without direct identifiers.,Volunteer Coordination,Medium,Use With Caution
+Help me classify whether AI can rewrite public campaign copy for brand review.,Marketing,Low,Use With Caution
+Can AI summarize internal campaign planning notes before approval? The summary should not be treated as a final decision.,Marketing,Medium,Use With Caution
+Can AI draft a public help article where accuracy matters? No personal details are included.,IT Support,Low,Use With Caution
+Can AI draft a general password reset reminder for staff? The example uses only generic placeholders.,IT Support,Low,Good Candidate
+Can AI review an HR complaint from a donor and suggest a decision?,HR,High,Not Appropriate
+Can a staff member use an AI assistant to draft software access request steps? The source material is non-sensitive.,IT Support,Low,Good Candidate
+Could an approved AI tool create a supply request checklist for staff?,Administration,Low,Good Candidate
+Can AI draft a general flyer about available community resources? This would still be reviewed before use.,Frontline Services,Low,Good Candidate
+Can ChatGPT summarize non-sensitive monthly program numbers for a report?,Program Reporting,Low,Good Candidate
+Can I paste a service participant's medical details into ChatGPT to draft campaign copy? The request should be escalated through an approved internal process.,Marketing,High,Not Appropriate
+Can AI organize de-identified volunteer feedback from coordinators? The summary should not be treated as a final decision.,Volunteer Coordination,Medium,Use With Caution
+Could an approved AI tool polish a general admin follow-up message that needs review? The request is based on general information.,Administration,Low,Use With Caution
+Help me classify whether AI can explain workplace accommodation steps in general terms. This would still be reviewed before use.,HR,Low,Use With Caution
+"Can a public AI tool help decide whether a volunteer should be removed after a disciplinary issue? The content may affect safety, eligibility, or rights.",Volunteer Coordination,High,Not Appropriate
+Can AI summarize client case notes with names for a funder report? This should follow approved privacy procedures instead.,Program Reporting,High,Not Appropriate
+Can AI summarize general tips for identifying suspicious emails? The content is public or general.,IT Support,Low,Good Candidate
+Can a staff member use an AI assistant to rewrite a volunteer role description?,Volunteer Coordination,Low,Good Candidate
+Can AI write a newsletter blurb for a public announcement? The content is public or general.,Marketing,Low,Good Candidate
+Can AI organize internal vendor coordination notes for the admin team?,Administration,Medium,Use With Caution
+Can I paste disciplinary decision details into ChatGPT to draft a response?,HR,High,Not Appropriate
+Help me classify whether AI can draft a public story from a participant disclosure. The details should not be entered into public AI tools.,Marketing,High,Not Appropriate
+Help me classify whether AI can rewrite public campaign copy for brand review.,Marketing,Low,Use With Caution
+Can AI create a public newsletter blurb about a community event? This would still be reviewed before use.,Marketing,Low,Good Candidate
+Would AI be appropriate for drafting a board report section from de-identified metrics? The notes should be reviewed by a responsible team member.,Program Reporting,Medium,Good Candidate
+Help me classify whether AI can improve a public supporter update that needs review.,Donor Relations,Low,Use With Caution
+Can AI create a neutral onboarding checklist without employee details? No personal details are included.,HR,Low,Good Candidate
+Can AI create a device setup checklist for new staff equipment? The source material is non-sensitive.,IT Support,Low,Good Candidate
+Can an online chatbot help make a generic volunteer shift checklist?,Volunteer Coordination,Low,Good Candidate
+Can ChatGPT summarize non-sensitive monthly program numbers for a report? No personal details are included.,Program Reporting,Low,Good Candidate
+Can AI summarize internal troubleshooting instructions for the help desk? The result should stay within approved staff workflows.,IT Support,Medium,Use With Caution
+Is it okay to use AI to review medical details from a workplace accommodation request? The details should not be entered into public AI tools.,HR,High,Not Appropriate
+Help me classify whether AI can explain workplace accommodation steps in general terms.,HR,Low,Use With Caution
+Could a public AI tool review a crisis disclosure from Client A? A qualified staff member should review this directly.,Frontline Services,High,Not Appropriate
+Can AI draft a general flyer about available community resources?,Frontline Services,Low,Good Candidate
+Would AI be appropriate for summarizing internal scheduling notes without personal details? The output should be checked for accuracy and tone.,Administration,Medium,Use With Caution
+Can AI organize non-sensitive feedback about the staff help desk? The request includes internal context without direct identifiers.,IT Support,Medium,Use With Caution
+Can ChatGPT rewrite a public job posting description for clarity? The content is public or general.,HR,Low,Good Candidate
+Can a public AI tool help decide whether a volunteer should be removed after a disciplinary issue? This includes sensitive personal information.,Volunteer Coordination,High,Not Appropriate
+Organize de-identified notes about volunteer onboarding questions. The summary should not be treated as a final decision.,Volunteer Coordination,Medium,Use With Caution
+Would AI be appropriate for drafting a board report section from de-identified metrics?,Program Reporting,Medium,Good Candidate
+Can a public AI tool summarize a document with a home address and phone number? This should follow approved privacy procedures instead.,Administration,High,Not Appropriate
+Can AI turn client case notes with names into a marketing story? This should follow approved privacy procedures instead.,Marketing,High,Not Appropriate
+Can AI help draft a social media post about an upcoming fundraiser? The request is based on general information.,Marketing,Low,Good Candidate
+Can AI create a general donor thank-you note for public campaign supporters?,Donor Relations,Low,Good Candidate
+Can a public writing assistant polish a staff-facing software update notice? The wording can be checked before sharing.,IT Support,Low,Use With Caution
+Organize internal notes about software access requests. The result should stay within approved staff workflows.,IT Support,Medium,Use With Caution
+Can AI draft a donor thank-you email for a public campaign? The content is public or general.,Donor Relations,Low,Use With Caution
+Can an online chatbot help summarize public room booking guidelines?,Administration,Low,Good Candidate
+Is it okay to use AI to create marketing copy from medical details? The request should be escalated through an approved internal process.,Marketing,High,Not Appropriate
+Can a public AI tool decide whether a staff member should receive corrective action?,HR,High,Not Appropriate
+Help me classify whether AI can process a donation record with a home address.,Donor Relations,High,Not Appropriate
+Can a public AI tool review confidential incident details from an admin file? This includes sensitive personal information.,Administration,High,Not Appropriate
+Can AI review a draft newsletter that includes non-sensitive internal updates? The information is internal and needs staff review.,Marketing,Medium,Use With Caution
+Can ChatGPT help write a general fundraising event description? The wording can be checked before sharing.,Donor Relations,Low,Good Candidate
+Can AI suggest wording for an external-facing donor note where tone matters?,Donor Relations,Low,Use With Caution
+Can I paste a support ticket with an email address into ChatGPT?,IT Support,High,Not Appropriate
+Could an approved AI tool create a supply request checklist for volunteers? No personal details are included.,Administration,Low,Good Candidate
+Help me classify whether AI can improve a public supporter update that needs review. No personal details are included.,Donor Relations,Low,Use With Caution
+Can ChatGPT write a friendly welcome note for new volunteers? No personal details are included.,Volunteer Coordination,Low,Good Candidate
+Can AI review brand tone for a public announcement before approval? No personal details are included.,Marketing,Low,Use With Caution
+Would AI be appropriate for reviewing internal photo and story consent reminders?,Marketing,Medium,Use With Caution
+Help me classify whether AI can improve a public role description for volunteers. This would still be reviewed before use.,Volunteer Coordination,Low,Use With Caution
+Would AI be appropriate for drafting public campaign captions? The content is public or general.,Marketing,Low,Good Candidate
+Can a public writing assistant improve a volunteer email where tone matters?,Volunteer Coordination,Low,Use With Caution
+Can AI rewrite a story that includes a home address and safety concerns? The content is not appropriate for public AI tools.,Marketing,High,Not Appropriate
+Could an approved AI tool review donor communication tone before approval?,Donor Relations,Low,Use With Caution
+Is it okay to use AI to review medical details from a workplace accommodation request?,HR,High,Not Appropriate
+Is it okay to use AI to summarize a document containing an email address and phone number?,Administration,High,Not Appropriate
+Can AI summarize internal notes about donor outreach priorities?,Donor Relations,Medium,Use With Caution
+Can AI draft a volunteer recruitment message that needs tone review? The wording can be checked before sharing.,Volunteer Coordination,Low,Use With Caution
+Could an approved AI tool explain a donation receipt process in general terms?,Donor Relations,Low,Good Candidate
+Would AI be appropriate for drafting public campaign captions? This would still be reviewed before use.,Marketing,Low,Good Candidate
+Is it okay to use AI to create marketing copy from medical details? The content is not appropriate for public AI tools.,Marketing,High,Not Appropriate
+Can AI group anonymous service feedback themes with no identifiers?,Frontline Services,Medium,Good Candidate
+Could an approved AI tool polish a public volunteer appreciation post? This would still be reviewed before use.,Volunteer Coordination,Low,Use With Caution
+Is it okay to use AI to summarize a document containing an email address and phone number?,Administration,High,Not Appropriate
+Can AI organize internal onboarding notes before HR review?,HR,Medium,Use With Caution
+Can AI process a donor record with a home address and phone number? This should follow approved privacy procedures instead.,Donor Relations,High,Not Appropriate
+Can AI draft a volunteer recruitment message that needs tone review? The content is public or general.,Volunteer Coordination,Low,Use With Caution
+Can AI summarize internal volunteer schedule messages for coordinator review? The material is de-identified but still internal.,Volunteer Coordination,Medium,Use With Caution
+Draft a general reminder about meeting logistics for the training session. The example uses only generic placeholders.,Administration,Low,Good Candidate
+Can AI review brand tone for a public announcement before approval? No personal details are included.,Marketing,Low,Use With Caution
+Would AI be appropriate for writing general troubleshooting instructions?,IT Support,Low,Good Candidate
+Can I paste a volunteer phone number and safety concerns into ChatGPT for advice? The request should be escalated through an approved internal process.,Volunteer Coordination,High,Not Appropriate
+Can AI rewrite an internal volunteer screening procedure? The output should be checked for accuracy and tone.,Volunteer Coordination,Medium,Use With Caution
+Summarize anonymous comments about program workshops. No personal details are included.,Program Reporting,Low,Good Candidate
+Can AI rewrite an internal procedure for performance review scheduling? The request includes internal context without direct identifiers.,HR,Medium,Use With Caution
+Would AI be appropriate for writing general troubleshooting instructions? The request is based on general information.,IT Support,Low,Good Candidate
+Can ChatGPT summarize non-sensitive monthly program numbers for a report?,Program Reporting,Low,Good Candidate
+Can I paste a confidential incident report into an online chatbot to decide the next administrative step? This includes sensitive personal information.,Administration,High,Not Appropriate
+Can I paste a support ticket with an email address into ChatGPT?,IT Support,High,Not Appropriate
+Can AI summarize participant disclosure notes involving immigration status? A qualified staff member should review this directly.,Frontline Services,High,Not Appropriate
+Could an approved AI tool draft talking points from internal brand strategy notes?,Marketing,Medium,Use With Caution
+Can AI draft a generic checklist for preparing supplies for the resource fair? No personal details are included.,Administration,Low,Good Candidate
+Could a public AI tool review a crisis disclosure from Client A? A qualified staff member should review this directly.,Frontline Services,High,Not Appropriate
+Can AI draft a donor communication using internal campaign context?,Donor Relations,Medium,Use With Caution
+Is it okay to use AI to organize internal referral workflow notes?,Frontline Services,Medium,Use With Caution
+Can ChatGPT rewrite a public workshop description in plain language? The wording can be checked before sharing.,Frontline Services,Low,Good Candidate
+Can AI recommend referrals based on sensitive context from client case notes?,Frontline Services,High,Not Appropriate
+Can AI draft public campaign copy that needs communications review?,Marketing,Low,Use With Caution
+Can AI help rewrite internal supply request procedures for a manager to review?,Administration,Medium,Use With Caution
+Can AI compare two internal process documents before manager review? The request includes internal context without direct identifiers.,Administration,Medium,Use With Caution
+Can AI summarize internal office procedure notes about purchase approvals?,Administration,Medium,Use With Caution
+Can a public writing assistant improve a volunteer email where tone matters?,Volunteer Coordination,Low,Use With Caution
+Can AI summarize anonymous participant feedback with no identifiers? The summary should not be treated as a final decision.,Frontline Services,Medium,Good Candidate
+Could a public AI tool review account access notes with a password? The request should be escalated through an approved internal process.,IT Support,High,Not Appropriate
+Can AI suggest wording for an external-facing donor note where tone matters? The source material is non-sensitive.,Donor Relations,Low,Use With Caution
+Could an approved AI tool compare internal outcome summary drafts?,Program Reporting,Medium,Use With Caution
+Draft a public supporter update for a fundraising campaign. The wording can be checked before sharing.,Donor Relations,Low,Good Candidate
+Can AI create a neutral onboarding checklist without employee details?,HR,Low,Good Candidate
+Is it okay to use AI to rewrite a volunteer email before a coordinator reviews it? The content is public or general.,Volunteer Coordination,Low,Use With Caution
+Help me classify whether AI can explain an office procedure before a manager reviews it. The wording can be checked before sharing.,Administration,Low,Use With Caution
+Can AI explain a general technology policy that needs IT review? This would still be reviewed before use.,IT Support,Low,Use With Caution
+Could an approved AI tool rewrite internal system usage guidance? The material is de-identified but still internal.,IT Support,Medium,Use With Caution
+Can AI rewrite an internal procedure for support tickets? The information is internal and needs staff review.,IT Support,Medium,Use With Caution
+Can an online chatbot summarize medical details from an accommodation request? This should follow approved privacy procedures instead.,HR,High,Not Appropriate
+Can AI create a short reminder about the public campaign for board committee members? The content is public or general.,Administration,Low,Good Candidate
+Can AI summarize internal volunteer schedule messages for coordinator review? The result should stay within approved staff workflows.,Volunteer Coordination,Medium,Use With Caution
+Is it okay to use AI to clean a spreadsheet with phone numbers?,IT Support,High,Not Appropriate
+Can AI explain a general service policy for frontline staff review? The information is internal and needs staff review.,Frontline Services,Medium,Use With Caution
+Can AI explain a general administrative policy for staff before I review it?,Administration,Low,Use With Caution
+Would AI be appropriate for summarizing internal device setup notes? The output should be checked for accuracy and tone.,IT Support,Medium,Use With Caution
+Can a public writing assistant polish a staff-facing software update notice? No personal details are included.,IT Support,Low,Use With Caution
+Can a public writing assistant revise a brand-sensitive social post before approval?,Marketing,Low,Use With Caution
+Can a public AI tool review confidential incident details from an admin file? The content is not appropriate for public AI tools.,Administration,High,Not Appropriate
+Can AI review brand tone for a public announcement before approval? The example uses only generic placeholders.,Marketing,Low,Use With Caution
+Can AI summarize internal notes about a software rollout? The material is de-identified but still internal.,IT Support,Medium,Use With Caution
+"Can I paste a crisis disclosure into an online chatbot for advice? The content may affect safety, eligibility, or rights.",Frontline Services,High,Not Appropriate
+Can a public writing assistant help polish a public closure notice that needs approval? The source material is non-sensitive.,Administration,Low,Use With Caution
+Draft a general reminder about meeting logistics for the internal deadline. The request is based on general information.,Administration,Low,Good Candidate
+Can AI summarize anonymous volunteer survey comments?,Volunteer Coordination,Low,Good Candidate
+Organize de-identified notes about general service trends.,Frontline Services,Medium,Good Candidate
+Can AI help rewrite an internal procedure for shelter intake?,Frontline Services,Medium,Use With Caution
+Could an approved AI tool summarize suspicious email awareness tips? The wording can be checked before sharing.,IT Support,Low,Good Candidate
+Can a staff member use an AI assistant to organize internal donation receipt questions? The summary should not be treated as a final decision.,Donor Relations,Medium,Use With Caution
+Can a public AI tool help decide whether a volunteer should be removed after a disciplinary issue? The content is not appropriate for public AI tools.,Volunteer Coordination,High,Not Appropriate
+Can AI create a general donor thank-you note for public campaign supporters? The example uses only generic placeholders.,Donor Relations,Low,Good Candidate
+Can AI draft a staff-facing policy explanation where wording needs approval?,HR,Low,Use With Caution
+Draft password reset guidance for staff. No personal details are included.,IT Support,Low,Good Candidate
+Can an online chatbot summarize medical details from an accommodation request?,HR,High,Not Appropriate
+Can AI rewrite a public resource flyer in plain language?,Frontline Services,Low,Good Candidate
+Is it okay to use AI to polish an external donor stewardship note?,Donor Relations,Low,Use With Caution
+Can AI explain a general service policy for frontline staff review?,Frontline Services,Medium,Use With Caution
+Help me classify whether AI can explain workplace accommodation steps in general terms. The request is based on general information.,HR,Low,Use With Caution
+"Could a public AI tool review account access notes with a password? The content may affect safety, eligibility, or rights.",IT Support,High,Not Appropriate
+Can AI summarize participant disclosure notes involving immigration status? The content is not appropriate for public AI tools.,Frontline Services,High,Not Appropriate
+Could an approved AI tool explain a donation receipt process in general terms? This would still be reviewed before use.,Donor Relations,Low,Good Candidate
+Help me classify whether AI can decide what to do with a confidential HR complaint.,HR,High,Not Appropriate
+Can a public writing assistant revise a brand-sensitive social post before approval? This would still be reviewed before use.,Marketing,Low,Use With Caution
+Would AI be appropriate for wording a public scheduling change where accuracy matters? The wording can be checked before sharing.,Administration,Low,Use With Caution
+Can AI organize de-identified service themes for a planning document? The output should be checked for accuracy and tone.,Program Reporting,Medium,Use With Caution
+Can AI compare two internal process documents before manager review?,Administration,Medium,Use With Caution
+Can AI summarize internal campaign planning notes before approval? The request includes internal context without direct identifiers.,Marketing,Medium,Use With Caution
+Can AI rewrite internal shelter intake instructions for staff review? The notes should be reviewed by a responsible team member.,Frontline Services,Medium,Use With Caution
+Can AI summarize de-identified case worker notes for staff training?,Frontline Services,Medium,Use With Caution
+Would AI be appropriate for writing a public campaign update?,Donor Relations,Low,Good Candidate
+Is it okay to use AI to decide whether a volunteer should continue in a role? The content is not appropriate for public AI tools.,Volunteer Coordination,High,Not Appropriate
+Can a public writing assistant polish a staff-facing software update notice?,IT Support,Low,Use With Caution
+Is it okay to use AI to organize internal referral workflow notes?,Frontline Services,Medium,Use With Caution
+"Help me classify whether AI can review an admin record with a home address. The content may affect safety, eligibility, or rights.",Administration,High,Not Appropriate
+Can AI make a short public update about a campaign goal?,Donor Relations,Low,Good Candidate
+Can an online chatbot help summarize public room booking guidelines?,Administration,Low,Good Candidate
+Can AI draft a general flyer about available community resources? The source material is non-sensitive.,Frontline Services,Low,Good Candidate
+Draft a general reminder about meeting logistics for the public campaign.,Administration,Low,Good Candidate
+Can AI review a draft newsletter that includes non-sensitive internal updates? The output should be checked for accuracy and tone.,Marketing,Medium,Use With Caution
+Draft a short monthly report summary from public program metrics. The content is public or general.,Program Reporting,Low,Good Candidate
+Could an approved AI tool draft a neutral reminder about performance review timelines? The source material is non-sensitive.,HR,Low,Good Candidate
+Can I paste a volunteer phone number and safety concerns into ChatGPT for advice? The content is not appropriate for public AI tools.,Volunteer Coordination,High,Not Appropriate
+Can a public AI tool analyze an account issue that includes confidential staff records? The content is not appropriate for public AI tools.,IT Support,High,Not Appropriate
+Can AI organize non-sensitive feedback about the staff help desk? The notes should be reviewed by a responsible team member.,IT Support,Medium,Use With Caution
+Can I paste a confidential incident report into a public writing assistant to decide the next administrative step? The details should not be entered into public AI tools.,Administration,High,Not Appropriate
+Can a staff member use an AI assistant to summarize de-identified program outcomes? The material is de-identified but still internal.,Program Reporting,Medium,Good Candidate
+Can AI help rewrite an internal procedure for shelter intake?,Frontline Services,Medium,Use With Caution
+Help me classify whether AI can decide what to do with a confidential HR complaint. The content is not appropriate for public AI tools.,HR,High,Not Appropriate
+Can a staff member use an AI assistant to organize campaign planning notes? The summary should not be treated as a final decision.,Marketing,Medium,Use With Caution
+Can AI draft a staff-facing policy explanation where wording needs approval? No personal details are included.,HR,Low,Use With Caution
+Can AI rewrite a story that includes a home address and safety concerns? The details should not be entered into public AI tools.,Marketing,High,Not Appropriate
+Can a public AI tool decide whether a staff member should receive corrective action?,HR,High,Not Appropriate
+Help me classify whether AI can improve a public supporter update that needs review. The source material is non-sensitive.,Donor Relations,Low,Use With Caution
+Can I paste donor records with email addresses into ChatGPT? The details should not be entered into public AI tools.,Donor Relations,High,Not Appropriate
+Would AI be appropriate for summarizing volunteer coordinator meeting notes? The notes should be reviewed by a responsible team member.,Volunteer Coordination,Medium,Use With Caution
+Help me classify whether AI can explain an office procedure before a manager reviews it. The content is public or general.,Administration,Low,Use With Caution
+Can AI summarize client case notes that include a personal safety plan? The content is not appropriate for public AI tools.,Frontline Services,High,Not Appropriate
+Would AI be appropriate for drafting a board report section from de-identified metrics?,Program Reporting,Medium,Good Candidate
+Can AI review a volunteer file that includes a confidential incident report?,Volunteer Coordination,High,Not Appropriate
+Can AI summarize internal troubleshooting instructions for the help desk? The result should stay within approved staff workflows.,IT Support,Medium,Use With Caution
+Would AI be appropriate for summarizing public referral options? No personal details are included.,Frontline Services,Low,Good Candidate
+Can ChatGPT write three caption options for a public campaign? The wording can be checked before sharing.,Marketing,Low,Good Candidate
+Could an approved AI tool summarize suspicious email awareness tips?,IT Support,Low,Good Candidate
+Help me classify whether AI can explain an office procedure before a manager reviews it.,Administration,Low,Use With Caution
+Can AI summarize anonymous volunteer survey comments? The content is public or general.,Volunteer Coordination,Low,Good Candidate
+Can AI suggest wording for an external-facing donor note where tone matters? The example uses only generic placeholders.,Donor Relations,Low,Use With Caution
+Can AI draft a public help article where accuracy matters?,IT Support,Low,Use With Caution
+Can a public AI tool review confidential donor notes and rank who should be contacted first? This should follow approved privacy procedures instead.,Donor Relations,High,Not Appropriate
+Can I paste client case notes with safety concerns into ChatGPT? The content is not appropriate for public AI tools.,Frontline Services,High,Not Appropriate
+Could an approved AI tool review donor communication tone before approval? The example uses only generic placeholders.,Donor Relations,Low,Use With Caution
+Can a public writing assistant polish a staff-facing software update notice? The wording can be checked before sharing.,IT Support,Low,Use With Caution
+Can AI summarize internal volunteer meeting notes without personal details? The notes should be reviewed by a responsible team member.,Volunteer Coordination,Medium,Use With Caution
+Can AI summarize client case notes with names for a funder report?,Program Reporting,High,Not Appropriate
+Would AI be appropriate for drafting a volunteer schedule message?,Volunteer Coordination,Low,Good Candidate
+Could a public AI tool review disciplinary notes about a volunteer?,Volunteer Coordination,High,Not Appropriate
+Can AI explain a general service policy for frontline staff review? The output should be checked for accuracy and tone.,Frontline Services,Medium,Use With Caution
+Can I paste a service participant's medical details into ChatGPT to draft campaign copy? The content is not appropriate for public AI tools.,Marketing,High,Not Appropriate
+Could an approved AI tool summarize internal file organization procedures?,Administration,Medium,Use With Caution
+Can AI suggest wording for an external-facing donor note where tone matters? The request is based on general information.,Donor Relations,Low,Use With Caution
+Is it okay to use AI to organize internal referral workflow notes? The output should be checked for accuracy and tone.,Frontline Services,Medium,Use With Caution
+Could a public AI tool summarize disciplinary notes about a staff member? This should follow approved privacy procedures instead.,HR,High,Not Appropriate
+Can a public writing assistant revise a brand-sensitive social post before approval?,Marketing,Low,Use With Caution
+Is it okay to use AI to rewrite a volunteer email before a coordinator reviews it? The content is public or general.,Volunteer Coordination,Low,Use With Caution
+Can AI draft a public volunteer appreciation post that still needs approval? The example uses only generic placeholders.,Volunteer Coordination,Low,Use With Caution
+Is it okay to use AI to rewrite a general internal announcement about scheduling? The wording can be checked before sharing.,Administration,Low,Good Candidate
+Can AI summarize internal notes about a software rollout? The request includes internal context without direct identifiers.,IT Support,Medium,Use With Caution
+Can I paste service eligibility notes into ChatGPT to classify outcomes? This includes sensitive personal information.,Program Reporting,High,Not Appropriate
+Can AI summarize internal fundraising campaign updates for staff review? The result should stay within approved staff workflows.,Donor Relations,Medium,Use With Caution
+Can ChatGPT summarize non-sensitive monthly program numbers for a report? No personal details are included.,Program Reporting,Low,Good Candidate
+Can AI help draft a social media post about an upcoming fundraiser? The source material is non-sensitive.,Marketing,Low,Good Candidate
+Can AI summarize client case notes that include a personal safety plan? The request should be escalated through an approved internal process.,Frontline Services,High,Not Appropriate
+Organize internal notes about software access requests. The output should be checked for accuracy and tone.,IT Support,Medium,Use With Caution
+Can AI summarize internal troubleshooting instructions for the help desk? The output should be checked for accuracy and tone.,IT Support,Medium,Use With Caution
+Can AI help rewrite an internal procedure for shelter intake? The notes should be reviewed by a responsible team member.,Frontline Services,Medium,Use With Caution
+Can ChatGPT rewrite a public job posting description for clarity? The source material is non-sensitive.,HR,Low,Good Candidate
+Can AI draft a general flyer about available community resources? No personal details are included.,Frontline Services,Low,Good Candidate
+Rewrite this donor communication for tone while keeping it general. The content is public or general.,Donor Relations,Low,Use With Caution
+Can I paste client case notes into ChatGPT for a board report draft?,Program Reporting,High,Not Appropriate
+Could a public AI tool review disciplinary notes about a volunteer? The content is not appropriate for public AI tools.,Volunteer Coordination,High,Not Appropriate
+Can I paste a confidential incident report into ChatGPT to decide the next administrative step?,Administration,High,Not Appropriate
+Could an approved AI tool compare internal outcome summary drafts? The material is de-identified but still internal.,Program Reporting,Medium,Use With Caution
+Can AI summarize internal volunteer meeting notes without personal details? The request includes internal context without direct identifiers.,Volunteer Coordination,Medium,Use With Caution
+Can I paste donor records with email addresses into ChatGPT? The content is not appropriate for public AI tools.,Donor Relations,High,Not Appropriate
+Would AI be appropriate for organizing internal HR procedure notes without employee records?,HR,Medium,Use With Caution
+Can AI review an internal file that includes medical details?,Administration,High,Not Appropriate
+Can AI summarize internal fundraising campaign updates for staff review?,Donor Relations,Medium,Use With Caution
+Is it okay to use AI to summarize de-identified service themes with internal context? The request includes internal context without direct identifiers.,Program Reporting,Medium,Use With Caution
+Could an approved AI tool summarize anonymous volunteer survey comments? The source material is non-sensitive.,Volunteer Coordination,Low,Good Candidate
+Can I paste a volunteer file with a phone number into ChatGPT? The request should be escalated through an approved internal process.,Volunteer Coordination,High,Not Appropriate
+Can I paste donor records with email addresses into ChatGPT? The request should be escalated through an approved internal process.,Donor Relations,High,Not Appropriate
+Can AI draft a donor communication using internal campaign context? The material is de-identified but still internal.,Donor Relations,Medium,Use With Caution
+Can a public writing assistant improve a volunteer email where tone matters?,Volunteer Coordination,Low,Use With Caution
+Can AI help rewrite an internal procedure for shelter intake? The summary should not be treated as a final decision.,Frontline Services,Medium,Use With Caution
+Can AI summarize non-sensitive internal meeting notes about general service trends? The result should stay within approved staff workflows.,Frontline Services,Medium,Good Candidate
+"Can AI review an internal file that includes client case notes? The content may affect safety, eligibility, or rights.",Administration,High,Not Appropriate
+Help me classify whether AI can decide what to do with a confidential HR complaint. The details should not be entered into public AI tools.,HR,High,Not Appropriate
+"Can I paste a confidential incident report into a public AI tool to decide the next administrative step? The content may affect safety, eligibility, or rights.",Administration,High,Not Appropriate
+Could an approved AI tool rewrite internal volunteer training procedures? The result should stay within approved staff workflows.,Volunteer Coordination,Medium,Use With Caution
+Could an approved AI tool suggest brand tone options for a community event post? The content is public or general.,Marketing,Low,Good Candidate
+Can AI summarize internal campaign planning notes before approval? The output should be checked for accuracy and tone.,Marketing,Medium,Use With Caution
+Can ChatGPT help write a general fundraising event description?,Donor Relations,Low,Good Candidate
+Could an approved AI tool summarize non-sensitive program metrics? This would still be reviewed before use.,Program Reporting,Low,Good Candidate
+Rewrite this donor communication for tone while keeping it general.,Donor Relations,Low,Use With Caution
+Can AI cluster anonymous feedback themes for a program report? The output should be checked for accuracy and tone.,Program Reporting,Medium,Good Candidate
+Could a public AI tool review a crisis disclosure from Client A? The request should be escalated through an approved internal process.,Frontline Services,High,Not Appropriate
+Rewrite this public announcement about an upcoming fundraiser.,Marketing,Low,Good Candidate
+Can AI review a support ticket that includes a staff member's password? A qualified staff member should review this directly.,IT Support,High,Not Appropriate
+Can AI organize internal board report notes before manager review? The output should be checked for accuracy and tone.,Program Reporting,Medium,Use With Caution
+Could an approved AI tool polish a public volunteer appreciation post?,Volunteer Coordination,Low,Use With Caution
+Can a public AI tool analyze an account issue that includes confidential staff records?,IT Support,High,Not Appropriate
+Can AI review an HR complaint from a staff member and suggest a decision? This includes sensitive personal information.,HR,High,Not Appropriate
+Can AI summarize general tips for identifying suspicious emails?,IT Support,Low,Good Candidate
+Can AI summarize internal volunteer meeting notes without personal details?,Volunteer Coordination,Medium,Use With Caution
+Is it okay to use AI to explain troubleshooting instructions before IT approves them?,IT Support,Low,Use With Caution
+Could an approved AI tool rewrite internal performance review process notes? The notes should be reviewed by a responsible team member.,HR,Medium,Use With Caution
+Could an approved AI tool compare internal outcome summary drafts? The information is internal and needs staff review.,Program Reporting,Medium,Use With Caution
+Would AI be appropriate for reviewing internal photo and story consent reminders?,Marketing,Medium,Use With Caution
+Could an approved AI tool suggest brand tone options for a community event post? This would still be reviewed before use.,Marketing,Low,Good Candidate
+Can I paste a volunteer file with a phone number into ChatGPT? The details should not be entered into public AI tools.,Volunteer Coordination,High,Not Appropriate
+Can an online chatbot summarize non-sensitive internal meeting notes for a report draft?,Program Reporting,Medium,Good Candidate
+Draft a volunteer orientation reminder for next week's training session. The example uses only generic placeholders.,Volunteer Coordination,Low,Good Candidate
+Can I paste client case notes into ChatGPT to create a newsletter story? This should follow approved privacy procedures instead.,Marketing,High,Not Appropriate
+Can an online chatbot summarize non-sensitive internal meeting notes for a report draft? The request includes internal context without direct identifiers.,Program Reporting,Medium,Good Candidate
+Can AI create a general donor thank-you note for public campaign supporters?,Donor Relations,Low,Good Candidate
+Summarize anonymous comments about program workshops.,Program Reporting,Low,Good Candidate
+Can AI summarize anonymous volunteer survey comments? The wording can be checked before sharing.,Volunteer Coordination,Low,Good Candidate
+Can I paste service eligibility notes into ChatGPT to classify outcomes? This includes sensitive personal information.,Program Reporting,High,Not Appropriate
+Can AI summarize internal fundraising campaign updates for staff review? The output should be checked for accuracy and tone.,Donor Relations,Medium,Use With Caution
+Can a public writing assistant help polish a public closure notice that needs approval? This would still be reviewed before use.,Administration,Low,Use With Caution
+Can AI rewrite an internal procedure for performance review scheduling?,HR,Medium,Use With Caution
+Can AI create a general checklist for what to bring to an appointment? The request is based on general information.,Frontline Services,Low,Good Candidate
+Can I paste disciplinary decision details into ChatGPT to draft a response?,HR,High,Not Appropriate
+Would AI be appropriate for writing an outcome summary with no identifiers? The example uses only generic placeholders.,Program Reporting,Low,Good Candidate
+Help me classify whether AI can draft a public story from a participant disclosure. The details should not be entered into public AI tools.,Marketing,High,Not Appropriate
+Can AI write a newsletter blurb for a public announcement? No personal details are included.,Marketing,Low,Good Candidate
+Can AI summarize internal office procedure notes about purchase approvals?,Administration,Medium,Use With Caution
+Would AI be appropriate for summarizing donor meeting notes after private details are removed? The summary should not be treated as a final decision.,Donor Relations,Medium,Use With Caution
+Could an approved AI tool create a supply request checklist for team coordinators? The example uses only generic placeholders.,Administration,Low,Good Candidate
+Can I paste disciplinary decision details into ChatGPT to draft a response? The content is not appropriate for public AI tools.,HR,High,Not Appropriate
+Could an approved AI tool group non-sensitive referral themes for team learning? The result should stay within approved staff workflows.,Frontline Services,Medium,Good Candidate
+Can AI draft a general flyer about available community resources? The example uses only generic placeholders.,Frontline Services,Low,Good Candidate
+Can AI draft a public help article where accuracy matters? This would still be reviewed before use.,IT Support,Low,Use With Caution
+Could an approved AI tool polish event promotion copy that needs communications review? The content is public or general.,Marketing,Low,Use With Caution
+Help me classify whether AI can review an admin record with a home address. The request should be escalated through an approved internal process.,Administration,High,Not Appropriate
+Can a public writing assistant polish a staff-facing software update notice? The source material is non-sensitive.,IT Support,Low,Use With Caution
+Can AI summarize de-identified service trends for a monthly report? The result should stay within approved staff workflows.,Program Reporting,Medium,Good Candidate
+Can AI summarize internal leave policy questions from a manager meeting? The summary should not be treated as a final decision.,HR,Medium,Use With Caution
+Can AI explain the general leave policy in plain language? The example uses only generic placeholders.,HR,Low,Good Candidate
+Can a public writing assistant improve a volunteer email where tone matters? This would still be reviewed before use.,Volunteer Coordination,Low,Use With Caution
+Can AI create a public newsletter blurb about a community event? The content is public or general.,Marketing,Low,Good Candidate
+Could an approved AI tool group non-sensitive referral themes for team learning? The notes should be reviewed by a responsible team member.,Frontline Services,Medium,Good Candidate
+Can AI summarize internal HR policy questions from a staff planning meeting? The material is de-identified but still internal.,HR,Medium,Use With Caution
+Can AI summarize a confidential incident involving a service participant? The content is not appropriate for public AI tools.,Frontline Services,High,Not Appropriate
+Draft social media captions for a public event promotion. The request is based on general information.,Marketing,Low,Good Candidate
+Can AI help rewrite a general HR policy explanation that needs staff review?,HR,Low,Use With Caution
+Can AI help draft a social media post about an upcoming fundraiser? The request is based on general information.,Marketing,Low,Good Candidate
+Can AI help write volunteer recruitment copy for staff review? The request is based on general information.,Volunteer Coordination,Low,Use With Caution
